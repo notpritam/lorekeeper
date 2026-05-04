@@ -1,35 +1,42 @@
 # Knowledge Matrix
 
-<!-- WHO KNOWS WHAT — the #1 source of inconsistencies in fiction. -->
-<!-- Update this every time a character learns, reveals, or suspects something. -->
-
 ## Secrets & Key Information
 
-| Info / Secret | Character A | Character B | Character C | Character D |
-|--------------|-------------|-------------|-------------|-------------|
-| {description} | knows (s03) | suspects (s08) | unaware | learns (s15) |
+| Info / Secret | Itachi | Naruto | Sasuke | Fugaku | Shikamaru |
+|--------------|--------|--------|--------|--------|-----------|
+| Original massacre order (Danzo ordered Itachi to kill the clan) | knows (backstory) | unaware | unaware | knows (backstory) | unaware |
+| Itachi killed Danzo the night of the coup | knows (backstory) | unaware | unaware | knows (backstory) | unaware |
+| The coup was pre-planned (not a "defensive action") | knows (backstory) | unaware | unaware | knows (backstory) | suspects (from Shikaku) |
+| Itachi feeds intel to Jiraiya's network | knows (backstory) | unaware | unaware | unaware | unaware |
+| Naruto can communicate with the Nine-Tails | unaware | knows (backstory) | unaware | unaware | unaware |
+| Shikaku leads the resistance | unaware | unaware | unaware | unaware | unaware (learns s11) |
+| The Nine-Tails attack was connected to an Uchiha (Obito) | unaware | unaware | unaware | unaware | unaware |
+| Fugaku has Mangekyo Sharingan | knows (backstory) | unaware | suspects | knows (backstory) | unaware |
+| Naruto's parents were Minato and Kushina | knows (backstory) | unaware | unaware | knows (backstory) | unaware |
+| The Uchiha elders want to extract the Nine-Tails | suspects (s01) | unaware | unaware | knows (backstory) | unaware |
+| Itachi's eyesight is deteriorating | knows (backstory) | unaware | unaware | unaware | unaware |
+| Sasuke is questioning the regime | unaware | unaware | knows (backstory) | unaware | unaware |
 
 ### Legend
-- **knows (sN)**: learned this fact in scene N
+- **knows (sN)**: learned this fact in scene N (or backstory)
 - **suspects (sN)**: began suspecting in scene N
 - **unaware**: does not know
 - **told (sN)**: was explicitly told in scene N
 - **witnessed (sN)**: saw it happen in scene N
 - **lied to (sN)**: was given false info in scene N
-- **forgot**: knew but has forgotten (if relevant)
 
 ## Information Flow Log
 
-<!-- Track how information moves between characters -->
-
 | Scene | Info/Secret | From | To | Method | Accurate? |
 |-------|-----------|------|-----|--------|-----------|
-| | | | | told / overheard / discovered / deduced / lied | yes / partial / false |
+| — | — | — | — | — | — |
 
 ## Consistency Rules
 
-<!-- Hard rules about information. e.g., "Character B must NOT learn X before scene 20" -->
-
 | Rule | Reason | Violated? |
 |------|--------|-----------|
-| | | |
+| Naruto must NOT learn about his parents before Kurama tells him | Emotional impact requires it to come from the Fox, not exposition | no |
+| Sasuke must NOT learn about the massacre order before Itachi tells him (Ch 25) | The brother-to-brother reveal is the emotional climax | no |
+| Shikamaru must NOT know about the resistance before Shikaku tells him (Ch 11) | His recruitment is a key scene | no |
+| Itachi must NOT know about Obito until the finale | Keeps the true threat hidden | no |
+| Fugaku must NOT know about Itachi's spy network until Ch 20 | Itachi's double life collapsing is the Act 2B crisis | no |
