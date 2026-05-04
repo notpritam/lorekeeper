@@ -1,0 +1,37 @@
+# Cultures
+
+<!-- One section per distinct culture in the story world. -->
+<!-- Only detail cultures that are relevant to the story. -->
+
+## {Culture Name}
+
+### Social Structure
+- **Hierarchy**: 
+- **Gender Roles**: 
+- **Coming-of-Age**: 
+- **Social Mobility**: 
+
+### Customs & Daily Life
+- **Traditions**: 
+- **Taboos**: <!-- things that are forbidden or deeply offensive -->
+- **Greetings/Etiquette**: 
+- **Cuisine**: 
+- **Clothing**: 
+
+### Art & Expression
+- **Art Forms**: 
+- **Music**: 
+- **Architecture**: 
+- **Storytelling Traditions**: 
+
+### Belief System
+- **Religion/Philosophy**: 
+- **Creation Myth**: 
+- **Values**: <!-- what this culture prizes most -->
+- **Superstitions**: 
+- **Death Rituals**: 
+
+### Language Notes
+- **Formality Registers**: <!-- how speech changes with status -->
+- **Common Expressions**: 
+- **Naming Conventions**: 

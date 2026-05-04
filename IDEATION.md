@@ -139,6 +139,85 @@ The consistency problem is a state management problem, not a generation problem.
 - Is the overhead of maintaining state files worth the consistency gain?
 - Does the writer's block assistance feel grounded vs. generic?
 
+## Phase 5: Text-to-Visual Adaptation (Manga / Illustrated Stories)
+
+### The Idea
+
+Take text-based stories — fan fiction or original — and convert them into manga-style or illustrated visual narratives. Instead of prose-only output, Lorekeeper produces panel layouts, character visuals, and scene compositions. This turns a writing tool into a visual storytelling tool.
+
+### Why This Works
+
+- Manga/manhwa/webtoon readership dwarfs text fiction readership
+- Webtoon (Naver) has 170M+ monthly active users vs. Royal Road's 14M
+- Visual content gets 10-50x more engagement on social platforms
+- AI image generation is now good enough for consistent character rendering (with the right reference system)
+- Lorekeeper's character appearance files + psychology files are exactly the structured data needed to maintain visual consistency across panels
+
+### Story Source Platforms (where to find stories to adapt)
+
+#### Fan Fiction (text-based, candidates for visual adaptation)
+
+| Platform | Size | Content Type | Notes |
+|----------|------|-------------|-------|
+| **Archive of Our Own (AO3)** | 10M users, 17.2M+ works | Fan fiction only | Largest, most engaged. Marauders HP, MCU, anime fandoms. Nonprofit, no monetization. |
+| **Wattpad** | 90M users | Fan fiction + original | Romance/YA dominant. Paid Stories program for top authors. |
+| **FanFiction.net** | Legacy, declining | Fan fiction only | Millions of older works. Unmaintained but still a source. |
+| **Scribblehub** | Growing | Fan fiction + original | LitRPG, isekai, fantasy. ~40% fanfic. |
+
+#### Original Web Fiction (text-based, candidates for visual adaptation)
+
+| Platform | Size | Content Type | Monetization |
+|----------|------|-------------|-------------|
+| **Royal Road** | 14M monthly visits | Original only | Patreon links. Top: $79K/mo. LitRPG/progression fantasy dominant. |
+| **Webnovel (Qidian)** | Largest by revenue | Original only | Exclusive contracts $200-2K+/mo. Cultivation, urban fantasy. |
+| **Tapas** | 1.6M readers | Original (80% comics, 20% prose) | Ad share + tips + premium. |
+| **Ream** | Growing | Original | Fiction-native subscriptions. Up to 90% royalties. |
+| **Substack** | Niche for fiction | Original | 10% cut. Mostly nonfiction but fiction serialization growing. |
+
+#### Visual Story Platforms (where adapted manga/visual stories would be published)
+
+| Platform | Size | Format | Monetization |
+|----------|------|--------|-------------|
+| **Webtoon** | 170M+ MAU | Vertical scroll manhwa/webtoon | Ad revenue + Fast Pass (early access) |
+| **Tapas** | 1.6M readers | Vertical scroll comics | Ad share + premium + tips |
+| **Manga Plus (Shueisha)** | Large | Traditional manga format | Publisher-driven |
+| **Pixiv** | 84M+ users | Manga, illustrations | Fanbox (subscriptions) |
+| **Instagram/TikTok** | Billions | Short-form visual panels | Audience building → external monetization |
+| **Patreon/Ream** | Varies | Any format | Direct subscriptions for visual chapters |
+
+### How It Works with Lorekeeper
+
+1. **Character appearance files already define visual reference** — height, build, hair, clothing, distinguishing marks, mutable vs. locked features
+2. **Scene files define composition** — who's present, emotional beats, sensory anchors, key moments
+3. **New template needed: `panels.md`** per scene — panel layout, shot type (close-up/wide/action), dialogue placement, visual emphasis
+4. **AI image generation** uses character appearance files as consistent reference across all panels
+5. **Style guide** per story — art style (manga, manhwa, western comic), line weight, color palette, panel conventions
+
+### Visual Adaptation Pipeline
+
+```
+Text Story (any platform) → Import into Lorekeeper → Structure into scenes/characters
+    → Generate panel layouts per scene
+    → AI generates consistent character visuals from appearance files
+    → Compose panels with dialogue from draft
+    → Export as vertical scroll (webtoon) or page layout (manga)
+```
+
+### What This Unlocks
+
+- **Adapt popular fan fiction into manga** — huge untapped demand. Popular AO3 fics have millions of hits but no visual version.
+- **Original stories as webtoons** — Royal Road LitRPG as manhwa is a proven format (Solo Leveling started as a web novel)
+- **Cross-format publishing** — same story, text version on Royal Road, manga version on Webtoon
+- **Dramatically larger audience** — visual stories reach readers who would never read 100K words of prose
+
+### Key Challenges
+
+- AI image consistency across 100+ panels (same character must look the same every time)
+- Panel composition and visual storytelling is a distinct skill from prose writing
+- Copyright/licensing for adapting others' fan fiction vs. adapting your own
+- Art style consistency across chapters
+- Text-to-visual is lossy — prose interiority (thoughts, feelings) doesn't translate directly to panels
+
 ## Open Questions
 
 - How much state detail is "enough" vs. diminishing returns? (Too little = inconsistency. Too much = tedious to maintain.)
@@ -147,6 +226,10 @@ The consistency problem is a state management problem, not a generation problem.
 - Should the consistency checker be a background process or on-demand?
 - For fan fiction: how to encode canon knowledge? Full canon dump vs. curated relevant canon?
 - File format: pure markdown, or markdown + frontmatter (YAML) for machine-readable fields?
+- For visual adaptation: what AI image models maintain character consistency best? (Flux, SDXL + LoRA, Midjourney character reference?)
+- Panel layout generation: rule-based templates or AI-composed?
+- Legal: can you adapt someone else's fan fiction into manga, or only your own?
+- Should Lorekeeper handle the visual pipeline itself or export to dedicated manga tools (Clip Studio Paint, MediBang)?
 
 ## Principles
 
