@@ -2,24 +2,73 @@
 
 A local story management workbench that maintains narrative consistency. Stories are managed as structured markdown files. AI acts as a constrained collaborator — not a generator.
 
+## Quick Start — Every Session
+
+1. Run `/story-status` to see where the story is
+2. Follow its recommended action — typically one of the commands below
+
+## Workflow Commands
+
+| Command | Purpose |
+|---------|---------|
+| `/story-status` | Assess progress, show next scene, list issues |
+| `/write-scene {slug}` | Full scene creation workflow (context → brief → draft) |
+| `/update-state {scene}` | Post-write: update character states, knowledge matrix, promises, threads, timeline, STATUS.md |
+| `/check-consistency` | Full audit across entire story |
+| `/review-scene {scene}` | Quality/pacing/voice review of a scene |
+| `/expand-character {name}` | Fill in template files (appearance, arc, relationships) |
+| `/story-init {name}` | Bootstrap a new story from templates |
+
+**Standard writing loop**: `story-status` → `write-scene` → `validate` → `update-state` → `check-consistency`
+
+## Git Workflow
+
+Each chapter is written on its own branch and merged to the story trunk after validation passes.
+
+```
+main                          ← project root (ideation, templates, tooling)
+  └── story/{name}            ← story trunk (protected — validated chapters only)
+      └── chapter/s{NN}-slug  ← chapter work branch (WIP commits allowed)
+```
+
+**Pre-commit hook** (`scripts/validate-chapter.sh`) blocks merges to protected branches unless the chapter's `validation.md` passes all 20 checks. WIP commits on chapter branches are free.
+
+See per-story CLAUDE.md for story-specific branching rules.
+
 ## Project Structure
 
 ```
 lorekeeper/
+├���─ .claude/commands/         # Workflow skills (the commands above)
 ├── templates/story/          # Template files for new stories
-│   ├── story.md              # Premise, theme, tone, POV rules
-│   ├── direction.md          # Beat sheet, pacing, chapter outline
-│   ├── characters/_template/ # Character template files
-│   ├── scenes/_template/     # Scene template files
-│   ├── timeline/             # Master timeline + arc templates
-│   ├── world/                # Rules, locations, factions, cultures
-│   └── consistency/          # Promises, threads, knowledge matrix, log
 ├── stories/                  # Actual stories live here
-│   └── {story-name}/        # One folder per story (copied from templates)
-└── IDEATION.md              # Product vision and design decisions
+│   └── {story-name}/
+│       ├── STATUS.md         # Living progress tracker (read this first)
+│       ├── story.md          # Premise, theme, tone, POV rules
+│       ├── direction.md      # Beat sheet, pacing, chapter outline
+│       ├── characters/       # One folder per character
+│       ├── scenes/           # One folder per scene (s01-slug, s02-slug, ...)
+│       ├── timeline/         # Master timeline + arc tracking
+│       ├── world/            # Rules, locations, factions, cultures
+│       ├── consistency/      # Promises, threads, knowledge matrix, log
+│       └── feedback/         # User notes and feedback (notes.md)
+└── IDEATION.md
 ```
 
+## STATUS.md
+
+Every story has a `STATUS.md` at its root. This is the **single source of truth** for:
+- How many scenes are written
+- What was written last and what comes next
+- Open consistency issues
+- Character and world building coverage gaps
+- User feedback that hasn't been addressed
+
+**Read STATUS.md first in every session.** Update it via `/update-state` after writing.
+
 ## Creating a New Story
+
+Use `/story-init {name}` or manually:
 
 1. Copy `templates/story/` to `stories/{story-name}/`
 2. Fill in `story.md` first (premise, theme, tone)
@@ -65,6 +114,11 @@ When asked for help/suggestions:
 - Read `consistency/threads.md` to suggest thread advancement
 - Read `consistency/promises.md` to suggest payoff opportunities
 - Always ground suggestions in established character and world data
+
+### User Feedback
+- Check `feedback/notes.md` if it exists — contains user notes on plot, pacing, inconsistencies, and creative direction
+- Feedback should influence creative decisions (e.g., "more tension in Itachi's monologue" affects how you write his POV)
+- When feedback conflicts with the beat sheet, ask the user which takes priority
 
 ## Principles
 
