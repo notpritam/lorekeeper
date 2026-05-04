@@ -62,11 +62,11 @@
 
 | Character | Profile | Psychology | Appearance | Arc | Relationships | State Files |
 |-----------|---------|------------|------------|-----|---------------|-------------|
-| Kael (Walker) | done | done | — | — | — | — |
-| Nira Ashvane (Desperate) | done | done | — | — | — | — |
-| Theron Voss (Returned) | done | done | — | — | — | — |
-| Maren Calloway (Trader) | done | done | — | — | — | — |
-| Wren (Orphan) | done | done | — | — | — | — |
+| Kael (Walker) | done | done | done | pending | pending | — |
+| Nira Ashvane (Desperate) | done | done | done | pending | pending | — |
+| Theron Voss (Returned) | done | done | done | pending | pending | — |
+| Maren Calloway (Trader) | done | done | done | pending | pending | — |
+| Wren (Orphan) | done | done | done | pending | pending | — |
 
 ## World Building Coverage
 
