@@ -40,7 +40,7 @@
 - [x] Main characters (profiles + psychology) — 5 POV characters fully profiled
 - [x] Named Rift Cities and locations — Threshold, Greygate, Pinnacle, Bastion, Hollowreach, Ember's End, Greyhaven
 - [x] Beat sheet / direction — full 38-chapter puzzle-box structure with hidden web, cascade, foreshadowing map
-- [ ] POV rules per character
+- [x] POV rules per character — voice, vocabulary, biases, restrictions, what each notices/misses
 
 ## Last Update
 
