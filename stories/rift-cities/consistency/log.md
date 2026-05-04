@@ -7,7 +7,15 @@
 
 | # | Type | Scene | Description | Severity | Resolution |
 |---|------|-------|-------------|----------|-----------|
-| 1 | | | | critical / major / minor | |
+| — | — | — | No issues found after s01 consistency check | — | — |
+
+### s01 Consistency Check (post-write)
+
+- **World rules**: No violations. Gradient hum described as physical sensation (matches rules.md Substrate sensing). Tech-side dock correctly described as rigid-Substrate (sharper air, gas flames instead of Substrate lanterns). No magic use by Wren (correct — he's not a trained mage, just a sensor).
+- **Knowledge violations**: None. Wren never references information he shouldn't have. He doesn't know what the scar means, doesn't know his sensitivity is abnormal, doesn't know the information he drops will endanger anyone specific.
+- **Previous scene continuity**: N/A — first scene.
+- **Hook type variation**: N/A — first scene. Hook type is Question.
+- **Clean resolution**: No. Chapter ends with unresolved dread (Maren will notice the timing) and the dead-drop waiting to be collected.
 
 ## Issue Types
 

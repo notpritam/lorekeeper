@@ -28,11 +28,11 @@ There. Between the spice stall with the copper awning and the woman selling cloc
 
 The gradient market swallowed him like water closing over a stone.
 
-Stalls packed tight, canvas and metal frameworks rigged with both Substrate-fed lanterns and caged gas flames depending on which side of the invisible line you stood on. Vendors calling in three languages — the formal cadence of the inner kingdoms, the clipped efficiency of Compact trade-speak, and the patois that was pure Rift City, neither and both, words stolen from everywhere and assembled into something that only made sense if you'd grown up here. Wren dropped to street level between a spice stall and a woman selling clockwork birds that sang in notes that made your eyes water.
+Stalls packed tight, canvas and metal frameworks rigged with both Substrate-fed lanterns and caged gas flames depending on which side of the invisible line you stood on. Vendors calling in three languages — the formal cadence of the inner kingdoms, the clipped efficiency of Compact trade-speak, and the patois that was pure Rift City, neither and both, words stolen from everywhere and assembled into something that only made sense if you'd grown up here.
 
 He was on the ground now. Different rules.
 
-Rooftops were his. Down here belonged to everyone, which meant it belonged to whoever was watching. He pulled his shoulders in — smaller, faster, less visible. Tucked the package tighter. A gradient patrol moved through the northern aisle — two Compact-uniformed guards and one who wore the shimmer of a basic ward, a mage-liaison from the inner side. They weren't looking for him. They weren't looking for anyone specific. Patrols moved like weather in the market — predictable, avoidable, irrelevant if you weren't stupid.
+Rooftops were his. Down here belonged to everyone, which meant it belonged to whoever was watching. He pulled his shoulders in — smaller, faster, less visible. Tucked the package tighter. A gradient patrol moved through the northern aisle — two Compact-uniformed guards and one who wore the shimmer of a basic ward, a mage-liaison from the inner side. The Compact guards walked like they owned the market. The mage walked like she wished she were somewhere else. Neither of them looked down — which was the whole trick, really. Nobody dangerous ever looked down. They weren't looking for him. They weren't looking for anyone specific. Patrols moved like weather in the market — predictable, avoidable, irrelevant if you weren't stupid.
 
 Wren was many things. Stupid had never been profitable.
 
@@ -72,7 +72,7 @@ Sull waited at the third mooring post. She was a woman made of hard angles — s
 
 She took the package. Checked the seal — turning it in the lamplight, running a thumbnail along the wax edge. Satisfied, she pressed a coin into Wren's palm. Compact half-gear, freshly minted, warm from her pocket. Her eyes moved past him like he was furniture.
 
-Good. Clean. The best kind of person was the kind that didn't see you. The kind that completed the transaction and walked away and couldn't describe you if asked. Sull was perfect. Sull was safe.
+Good. Clean. The best kind of person was the kind that didn't see you. The kind that completed the transaction and walked away and couldn't describe you if asked. Sull was perfect. Sull was safe. If every person in Threshold had Sull's commitment to not giving a damn about anyone else, Wren's job would be the easiest thing in the world. Unfortunately, most people insisted on having opinions, and feelings, and facial expressions that you had to read or risk getting hit.
 
 Wren pocketed the coin and turned back toward the western market.
 
@@ -82,11 +82,15 @@ The gradient shifted.
 
 Subtle. Like a muscle unclenching somewhere deep. The air went from copper-sweet to something flatter, something that pressed against the inside of his mouth like a held breath. Wren's shoulders pulled up without his permission. His teeth buzzed wrong.
 
+And for a half-second — less — he felt something else. Not the gradient. Not the city. Something underneath, like a pulse that didn't match his own heartbeat. A low, aching pressure behind his breastbone, as if someone very far away was pressing their hand flat against the other side of a wall, hoping someone would press back. Loneliness. Not his. Not anyone's he could see. Just — there. In the stone. In the air. Gone before he could name it.
+
 Then it passed. Settled. The lanterns in the nearest stall flickered — amber-violet going briefly to just amber, losing the impossible color for a heartbeat — then recovered. Nobody around him seemed to notice. A merchant two stalls down adjusted her wards without looking up, automatic as breathing.
 
-Wren relaxed his shoulders. Forced them down. That happened sometimes. The gradient was a living thing — it breathed, shifted, settled. Some nights it ran rough. Everyone knew that.
+Wren relaxed his shoulders. Forced them down. That happened sometimes — the gradient running rough, the city's hum catching a strange note. Probably just the dough sitting wrong in his empty stomach. Probably just tired. Probably nothing.
 
-He bought the fried dough from Old Temmer — two pieces, one for now and one wrapped in cloth for his pocket. Temmer didn't give him change from the half-gear coin. Wren didn't ask. That was the arrangement: Temmer overcharged by exactly the amount that bought silence about Wren's routes through the back kitchen. Fair. Everything had a price and a reason.
+It was always probably nothing.
+
+He bought the fried dough from Old Temmer — two pieces, one for now and one wrapped in cloth for his pocket. Temmer didn't give him change from the half-gear coin. Wren didn't ask. That was the arrangement: Temmer overcharged by exactly the amount that bought silence about Wren's routes through the back kitchen. Fair. Everything had a price and a reason. Temmer's price was robbery. But the dough was good robbery, and Wren had long ago decided that being robbed by a competent cook was one of life's more acceptable indignities.
 
 He ate the first piece walking west. The dough was sweet and the oil was still hot and his hands were warm and the city was quieting toward midnight, the stalls closing one by one like eyes shutting. This was the good part. The finished-work part. The part where everything he needed to do was done and everything he needed to be was settled and he could just — walk. Just be a body moving through a city he knew like his own skeleton.
 

@@ -106,6 +106,87 @@ Before writing any scene, answer:
 - Not action-driven. Action serves revelation, never the reverse.
 - Not a mystery with one answer. It's a mystery with layers — solving one question opens three more, until the final layer reveals the thematic truth.
 
+## Reader Engagement Rules (from Royal Road research)
+
+### Competence Moments
+
+Every major character must have at least one set-piece scene where they deploy their specific intelligence to solve a problem the reader can appreciate. Smart characters doing smart things is addictive.
+
+| Character | Intelligence Type | Set-Piece Scene | What It Demonstrates |
+|-----------|------------------|-----------------|---------------------|
+| Wren | Social / perceptive | Ch 8 (navigating Nira through Threshold) + Ch 14 (talking the room down) | Reading people, engineering social outcomes, bridging factions |
+| Maren | Strategic / network | Ch 15 (escape from Threshold — burns contacts, builds exit) + a negotiation set-piece in an Outer Rift City | Code-switching, leverage, logistics under pressure |
+| Kael | Tactical / spatial | Ch 12 (first encounter with Theron) + Ch 33 (navigating the epicenter) | Combat assessment, terrain reading, using Walker abilities creatively |
+| Nira | Intuitive / Substrate | Ch 21 (opening the fragment) + Ch 35 (guiding the reconnection) | Sensing what others can't, translating the incomprehensible |
+| Theron | Physical / endurance | Ch 17 (beast fight) + Ch 34 (translating at the epicenter) | Raw power deployed with restraint, sacrifice as competence |
+
+### Humor as Coping Mechanism
+
+Humor is NOT tone-breaking — it's a survival tool. The funniest characters on Royal Road are also the most damaged. When the humor stops, the reader should be terrified.
+
+- **Wren**: Fast, irreverent, self-deprecating. The chatter IS the armor. When the chatter stops (Ch 25), the silence signals collapse. Push his humor HARDER in early chapters so the silence hits harder.
+- **Maren**: Dry, cutting, deflective. She uses wit to control conversations. When the wit vanishes (Ch 26, stripped of network), the vulnerability is devastating.
+- **Rule**: Humor comes from character voice, NEVER narrative commentary. No winking at the reader. The character is funny because being funny keeps them alive.
+
+### Impostor Tension Map
+
+Characters maintaining false identities or hiding their nature create chapter-by-chapter dread that's almost addictive.
+
+| Character | What They're Performing | For Whom | When It Cracks |
+|-----------|------------------------|----------|---------------|
+| Wren | "Cheerful useful kid" (hiding terror of abandonment + active betrayal) | Everyone, especially Maren | Ch 10-11 (betrayal exposed), Ch 20 (mask drops with Nira), Ch 25 (identity shatters) |
+| Maren | "Cold pragmatist" (hiding that she cares, hiding Walker program complicity) | Everyone | Ch 14-15 (burns contacts to save Wren), Ch 18 (program connection exposed), Ch 31 (admits "no deal, no angle") |
+| Theron | "Controlled soldier" (hiding corruption acceleration + enjoyment of killing) | The group | Ch 17 (hands don't change back), Ch 23 ("I liked it"), Ch 29 (Stage 3 visible to all) |
+| Kael | "Empty weapon" (hiding that he's starting to feel) | Himself mostly | Ch 19 (the nothing-expression breaks), Ch 22 (decides to go "for the first people who treated him as human"), Ch 30 (the rooftop — he speaks from feeling) |
+| Nira | "Hopeful refugee" (hiding transformation + ticking clock on Greyhaven) | The group | Ch 16 (hides expansion rate), Ch 27 (hides her marks), Ch 32 (full truth) |
+
+### Dramatic Irony Between POV Transitions
+
+Every POV switch should make the reader desperate to see when two pieces of information collide.
+
+| Reader Learns (from) | Character Who Doesn't Know | Collision Point |
+|---------------------|---------------------------|----------------|
+| Wren's dead-drop (Ch 1) | Maren — she doesn't know Wren's feeding Castor (Ch 2) | Ch 10-11 |
+| Maren's cargo was Walker program adjacent (Ch 2) | Kael — doesn't know who moved the supplies (Ch 4) | Ch 18 |
+| Kael checks his scar (Ch 4) | Wren — doesn't know what his own scar means (Ch 6) | Ch 24 |
+| Theron's shadow moves wrong (Ch 5) | Everyone — they don't know how far his corruption has progressed | Ch 17, Ch 29 |
+| Nira's elder was CRYING (Ch 3) | Nira — she doesn't know why yet | Ch 32 |
+
+### The Substrate Echo (new world element)
+
+The Substrate occasionally "echoes" — repeating sounds, images, or sensations from the past, like a traumatic flashback the land itself is having. Near the gradient and frontier:
+- A vendor hears a phrase in a language no one in Threshold speaks anymore
+- A building's shadow falls in the wrong direction for a heartbeat
+- The air tastes like ash in a place that never burned
+
+This is the Substrate's pain leaking through. NOT explained — experienced. The group encounters fragments of the Great War as they travel deeper. Not exposition dumps — sensory flashes that the characters can't interpret but the reader can collect across chapters.
+
+Each POV character perceives the echoes differently (reinforcing the thematic truth that the Substrate is one thing experienced differently):
+- **Wren**: feels a hum that doesn't match the gradient — like a second heartbeat
+- **Nira**: tastes emotions that aren't hers — grief, loneliness, reaching
+- **Kael**: sees a void, a negative space, like something was just there and left
+- **Theron**: hears words — fragments of the Evolved language — his corruption resonates
+- **Maren**: notices the economic traces — abandoned trade routes, prices that don't make sense, infrastructure built for people who aren't there anymore
+
+The reader who notices these are all the same phenomenon across different POV chapters gets the "click" before any character does.
+
+### Evolved Encounter (new plot element)
+
+Before the finale, the group should encounter a partially-surfaced Evolved who is trying to communicate but can't. This makes the expansion feel tragic BEFORE the full reveal in Ch 32-35.
+
+- Possibly during the journey (Ch 16-20 range)
+- The Evolved repeats a gesture, a word, something recognizably human buried under alien behavior
+- Nira senses it. Theron hears it. The others see a monster.
+- Plants the seed that the expansion is not pure hostility — there are people in there, drowning.
+
+### Reader-Solvable Puzzle Thread
+
+An attentive reader should be able to figure out the following BEFORE the characters:
+1. **Wren and Kael share a program origin** — the scars match (planted Ch 1, mirrored Ch 4, the reader can connect them by Ch 6)
+2. **Maren cares about Wren** — the coat, the unlocked hatch, the contacts burned (reader can decode "investment" = love by Ch 7)
+3. **The expansion is not an attack** — if the reader collects the Substrate echoes across POVs, the pattern of reaching/loneliness is visible by Ch 16-17, before Nira's Ch 21 reveal
+4. **Theron is hiding his progression** — his recovery times, his enjoyment, the shadow moving wrong — the reader should see Stage 3 coming before Ch 29
+
 ## Structural Inspirations
 
 | Source | What to steal |
@@ -115,6 +196,11 @@ Before writing any scene, answer:
 | Glass Onion | Layered misdirection. Social dynamics > surface plot. "Obvious" answers are traps. |
 | Dark Tower | Mythic weight. Group dynamics under existential pressure. The journey changes you. |
 | Fringe | Parallel systems reflecting each other. Science as horror. Institutional complicity. |
+| Mother of Learning (RR) | Internal consistency above all. Feels pre-planned. Protagonist starts unlikable and grows authentically. Nested mystery where each layer reveals a new scope. |
+| The Perfect Run (RR) | Comedy masking genuine pain. Humor as coping mechanism — when it stops, worry. Moral complexity through perspective (enemy in one context = friend in another). |
+| Pale Lights (RR) | Dual-POV showing same events from opposite positions. Dense worldbuilding delivered digestibly. Every character has massive flaws that don't feel contrived. |
+| Wander West, In Shadow (RR) | Literary prose quality. "Not really about what it seems to be about." Grounded magic. The surface quest hides the real story about what survivors owe each other. |
+| Game at Carousel (RR) | Episodic challenges within overarching meta-mystery. Internal rules consistency is EVERYTHING. Each arc reveals a piece of the larger puzzle. |
 
 ## Chapter Ending Law
 

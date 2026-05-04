@@ -2,11 +2,11 @@
 
 ## Progress
 
-- **Phase**: Pre-writing / Ideation
-- **Scenes written**: 0 / TBD
-- **Current act**: N/A
-- **Completion**: 0%
-- **Word count**: 0 (target: 100,000+)
+- **Phase**: Writing — Act 1 (The Convergence)
+- **Scenes written**: 1 / 38
+- **Current act**: Act 1 — Opening Image
+- **Completion**: ~3%
+- **Word count**: 3,650 (target: 100,000+)
 
 ## Ideation Checklist
 
@@ -44,39 +44,48 @@
 
 ## Last Update
 
-- Created all 5 POV characters with full profile.md and psychology.md:
-  - **Kael** (The Walker, 20) — escaped experiment subject, weapon→person arc
-  - **Nira Ashvane** (The Desperate, 17) — Greyhaven refugee, refugee→sage arc
-  - **Theron Voss** (The Returned, 19) — AWOL soldier, soldier→voice arc
-  - **Maren Calloway** (The Trader, 31) — Rift City smuggler/fixer, cynic→sacrifice arc
-  - **Wren** (The Orphan, 15) — street kid, invisible→essential arc
-- Each character has Wound/Lie/Want/Need, fear & coping patterns, decision patterns, internal contradictions, secrets, and formative backstory events
+- **Chapter 1 written**: "Threshold Night" (Wren POV) — 3,650 words, validation PASS (23/23)
+- Dead-drop betrayal thread planted. Possession-counting ritual established. Substrate sensitivity introduced as "normal." Neck scar planted. Route timing discrepancy as hook.
+- 11 foreshadowing promises planted (P001–P011, including Substrate Echo)
+- 8 threads opened/tracked (T001–T008)
+- Knowledge matrix initialized with 11 key secrets and their per-character awareness
+- Wren state file created (state/s01.md)
+
+### Previous milestones:
+
+- ALL pre-writing/ideation complete
+- Character files fully populated: profile, psychology, appearance, arc, relationships for all 5 POVs
+- World building complete: rules.md, factions/overview.md
+- Direction complete: 38-chapter beat sheet with hook map, foreshadowing map, cascade architecture
+- POV rules defined in story.md
+- Validation system + pre-commit hook operational
+- Git branching workflow defined and operational
 
 ## Next Step
 
-- Fill remaining world building TBDs: named nations, power/magic system, tech level, named locations
-- Character arc.md and relationships.md files for all 5 POV characters
-- POV rules per character (voice, restrictions, biases)
+- **Write Chapter 2** — Maren POV, same night from above. She sees Wren's timing. Doesn't investigate. We see her world: the network, the deals, the exhaustion. The cargo manifest with undecodable items (Walker program adjacent).
+- Hook type: Hitchcock Bomb (cargo manifest reader can't decode, Maren doesn't inspect)
+- Tension: 3 (setup/character)
 
 ## Character State Coverage
 
 | Character | Profile | Psychology | Appearance | Arc | Relationships | State Files |
 |-----------|---------|------------|------------|-----|---------------|-------------|
-| Kael (Walker) | done | done | — | — | — | — |
-| Nira Ashvane (Desperate) | done | done | — | — | — | — |
-| Theron Voss (Returned) | done | done | — | — | — | — |
-| Maren Calloway (Trader) | done | done | — | — | — | — |
-| Wren (Orphan) | done | done | — | — | — | — |
+| Kael (Walker) | done | done | done | done | done | — |
+| Nira Ashvane (Desperate) | done | done | done | done | done | — |
+| Theron Voss (Returned) | done | done | done | done | done | — |
+| Maren Calloway (Trader) | done | done | done | done | done | — |
+| Wren (Orphan) | done | done | done | done | done | s01 |
 
 ## World Building Coverage
 
 | Area | Status |
 |------|--------|
-| world/rules.md | in progress (Substrate, corruption, geography, war origin w/ full escalation, fauna, trade, Substrate's true nature, resolution mechanics done. Magic/tech details TBD) |
+| world/rules.md | done (Substrate, corruption, geography, war origin, fauna, trade, magic system, tech level, Walker program, economic/social rules) |
 | world/cultures.md | template |
-| world/factions/overview.md | in progress (political structure, Wastes factions, trade model, Anti-Expansion Military Order, Eldritch Cults done. Names TBD) |
-| world/locations/ | none created |
-| timeline/master.md | done (17-event pre-story timeline from unified civilization through present day) |
+| world/factions/overview.md | done (all nations named, governments defined, military/economy/culture, cross-region factions, antagonists) |
+| world/locations/ | none created (Threshold details emerging through prose — formalize after Act 1) |
+| timeline/master.md | done (18 events — 17 pre-story + 1 story event from s01) |
 | timeline/parallel-timeline.md | template |
 | timeline/arcs/ | none created |
 | references.md | done (30+ works catalogued) |

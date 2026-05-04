@@ -377,6 +377,36 @@ The Magic Lands and Tech Lands are **trade-dependent**. Neither is self-sufficie
 - **Economic System**: <!-- TBD -->
 - **Key Resources**: Food (Magic → Tech), manufactured goods (Tech → Magic), Substrate-infused materials (Magic exclusive), precision engineering (Tech exclusive)
 
+## Substrate Echoes
+
+The Substrate retains traces of traumatic events — like scar tissue in the fabric of reality. Near the gradient zones, the frontier, and especially near the epicenter, the Substrate occasionally "replays" fragments of the past.
+
+### How Echoes Manifest
+
+- **Not ghosts or visions**: Echoes are sensory fragments — a sound, a taste, a shadow falling wrong, air that smells like ash in a place that never burned. Brief, disorienting, often dismissed.
+- **Stronger near old war sites**: The Great War scarred the Substrate deeply. Locations where major draining or conversion happened produce more frequent and intense echoes.
+- **Intensifying as expansion accelerates**: The Substrate's increasing distress makes echoes more common. Frontier settlements report more echoes every year. Most dismiss them as "gradient sickness" symptoms.
+- **Not controllable**: No one can trigger or suppress echoes deliberately. They just happen.
+
+### Per-Character Perception
+
+Each person experiences echoes through the lens of their own Substrate relationship:
+
+| Perceiver Type | What They Experience | Example |
+|---------------|---------------------|---------|
+| Normal person | Vague unease, dismissed as imagination | "I thought I heard something" |
+| Mage (Substrate-trained) | Brief sensory distortion — a taste, a pressure change | A ward-maker feels her construct resonate with something that isn't there |
+| Substrate-sensitive (Nira, Wren) | Full sensory fragments — emotions, sounds, brief images | Nira tastes grief that isn't hers; Wren feels a second heartbeat in the gradient |
+| Walker (Kael) | Negative space — absence where something was | Kael sees a void, like a person-shaped hole in the Substrate field |
+| Returned / corrupted (Theron) | Words — fragments of the Evolved language his corruption resonates with | Theron hears syllables he almost understands, spoken by no one present |
+
+### Narrative Function
+
+Echoes serve three purposes:
+1. **World-building without exposition**: The reader experiences the Great War's aftermath, not through history lessons but through the land's pain.
+2. **Reader-solvable puzzle**: An attentive reader who collects echo descriptions across different POV chapters can deduce that these are ALL the same phenomenon before any character does.
+3. **Foreshadowing the Substrate's nature**: The echoes are the Substrate's equivalent of crying. It's in pain. It's been screaming for centuries. The expansion and the echoes are both symptoms of the same wound.
+
 ## Known Exceptions
 
 | Rule | Exception | Justification |

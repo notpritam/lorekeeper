@@ -29,10 +29,81 @@
 
 <!-- How does this story end? Even if rough — knowing the destination shapes every scene. -->
 
+## Mystery Architecture
+
+<!-- Stories that feel pre-planned earn reader trust. Stories that feel improvised lose it. -->
+<!-- Plan your reveals BACKWARD from the ending. What truth is the reader assembling? -->
+
+### Layers
+
+<!-- What the reader sees at each stage vs. what's actually happening -->
+
+| Layer | What Reader Thinks | What's Actually Happening | Revealed At |
+|-------|-------------------|--------------------------|-------------|
+| Surface | | | |
+| Social | | | |
+| Thematic / Cosmic | | | |
+
+### Foreshadowing Map — Seeds and Payoffs
+
+<!-- Every seed must have a planned payoff. Every payoff must have an earlier seed. -->
+<!-- Minimum gap: 5 chapters between plant and harvest for puzzle-box narratives. -->
+
+| Seed (planted) | Payoff (harvested) | Gap | Disguised As |
+|----------------|-------------------|-----|-------------|
+| | | | |
+
+### The Cascade — How Secrets Explode
+
+<!-- Each reveal should trigger the next crisis. Map the chain reaction. -->
+<!-- Secrets cannot detonate out of order — earlier ones must create conditions for later ones. -->
+
+```
+Reveal A exposed
+  → Forces Character X to confront Y
+    → Which exposes Reveal B
+      → ...
+```
+
+### Reader Experience by Act
+
+<!-- At each act break, what does the reader BELIEVE vs. what is ACTUALLY TRUE? -->
+
+| Act | Reader Believes | Actually True | Revealed At |
+|-----|----------------|---------------|-------------|
+| | | | |
+
+## Episodic Structure (for serial / web fiction)
+
+<!-- Each chapter or arc should deliver a satisfying micro-arc while advancing the macro-mystery. -->
+<!-- The serial reader needs a reason to return EACH chapter, not just at act breaks. -->
+
+### Micro-Arc Design
+
+<!-- Each waypoint / location / encounter can be its own episode with: -->
+<!-- 1. A localized problem to solve (competence moment for one character) -->
+<!-- 2. A puzzle piece revealed about the larger mystery -->
+<!-- 3. A relationship tested or deepened -->
+
+| Chapter/Arc | Localized Problem | Who Leads | Macro Reveal | Relationship Tested |
+|-------------|-------------------|-----------|-------------|-------------------|
+| | | | | |
+
+### POV Transition Irony
+
+<!-- Every POV switch should create dramatic irony. -->
+<!-- When Ch N ends, what does the reader know that Ch N+1's POV character doesn't? -->
+
+| Ch N (ending POV) | Reader Now Knows | Ch N+1 (new POV) | They Don't Know | Collision |
+|-------------------|-----------------|-----------------|-----------------|-----------|
+| | | | | |
+
 ## Act Summaries
 
 ### Act 1 — Setup
 <!-- What happens. What should the reader feel. -->
+<!-- CRITICAL: Front-load CHARACTER, not world. Give readers a person to care about in the first 3 chapters. -->
+<!-- The #1 reader complaint across all top-rated web fiction: slow starts with too much exposition. -->
 
 ### Act 2A — Fun & Games
 <!-- What happens. What should the reader feel. -->
@@ -52,6 +123,20 @@
 | 1 | | | |
 | 2 | | | |
 | 3 | | | |
+
+## Chapter Hook Map
+
+<!-- Every chapter MUST end on a hook. No chapter resolves cleanly. -->
+<!-- Vary hook types — never use the same type two chapters in a row. -->
+<!-- For puzzle-box narratives: 80%+ should be revelation or question hooks. -->
+
+### Hook Types
+
+<!-- revelation / hitchcock-bomb / mid-action-sever / question / emotional-betrayal / kishōtenketsu-turn / pov-switch / ticking-clock -->
+
+| Ch | POV | Hook Type | The Hook | Hidden Function |
+|----|-----|-----------|----------|-----------------|
+| | | | | |
 
 ## Chapter Outline
 

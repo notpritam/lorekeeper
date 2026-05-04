@@ -28,16 +28,21 @@
 
 <!-- The tensions that make them feel real. What do they believe vs. how do they act? -->
 <!-- e.g., "Believes in justice but covers for his brother" -->
+<!-- IMPORTANT: Characters with independent motivations who act AGAINST the protagonist's interests feel like real people. -->
+<!-- Characters who only serve the MC's story feel like NPCs. Give every named character their own agenda. -->
 
 - 
 
 ## Secrets
 
 <!-- Things they hide from other characters — and why -->
+<!-- Secrets are load-bearing walls in puzzle-box narratives. -->
+<!-- Each secret should connect to at least one other character's secret. Revealing one should pressure another. -->
+<!-- Map the cascade: if THIS secret is exposed, what other secret becomes unstable? -->
 
-| Secret | Hiding From | Why | Revealed At |
-|--------|-------------|-----|-------------|
-| | | | |
+| Secret | Hiding From | Why | Revealed At | Cascade (what it pressures) |
+|--------|-------------|-----|-------------|---------------------------|
+| | | | | |
 
 ## Backstory Events (formative)
 
@@ -46,3 +51,13 @@
 1. 
 2. 
 3. 
+
+## Reader Relationship
+
+<!-- How does the reader's understanding of this character shift over the story? -->
+<!-- The best characters are liked → tested → loved, or trusted → doubted → understood. -->
+<!-- Plan the emotional arc the READER takes with this character, not just the character's own arc. -->
+
+- **First impression**: <!-- What should the reader feel about them in their first scene? -->
+- **Midpoint reframe**: <!-- What new information changes how the reader sees them? -->
+- **Final understanding**: <!-- What does the reader know about them that the character might not know about themselves? -->

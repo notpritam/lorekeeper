@@ -57,6 +57,23 @@
 2. 
 3. 
 
+## Reader Engagement Beats
+
+<!-- Every scene should serve at least 2 of these. If it serves 0, the scene may not be pulling its weight. -->
+
+- **Competence moment**: <!-- does a character deploy their specific intelligence to solve a problem? What kind? -->
+- **Humor beat**: <!-- is there a moment of character-voice humor? What is it covering? -->
+- **Impostor tension**: <!-- is anyone performing / hiding their true nature in this scene? -->
+- **Dramatic irony**: <!-- does the reader know something a character in this scene doesn't? -->
+- **Reader-solvable clue**: <!-- is there a detail an attentive reader can connect to an earlier/later scene? -->
+
+## Chapter Hook (final beat)
+
+- **Hook Type**: <!-- revelation / hitchcock-bomb / mid-action-sever / question / emotional-betrayal / kishōtenketsu-turn / pov-switch / ticking-clock -->
+- **The Hook**: <!-- One sentence: what the reader is left with -->
+- **What it secretly sets up**: <!-- The deeper function this hook serves in the puzzle (not visible to reader yet) -->
+- **Reader's wrong assumption**: <!-- What the reader will THINK this hook means vs. what it actually means -->
+
 ## Leads To
 
 <!-- What this scene sets up. What must follow. -->

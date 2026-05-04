@@ -5,9 +5,19 @@
 
 ## Secrets & Key Information
 
-| Info / Secret | Character A | Character B | Character C | Character D |
-|--------------|-------------|-------------|-------------|-------------|
-| {description} | knows (s03) | suspects (s08) | unaware | learns (s15) |
+| Info / Secret | Wren | Maren | Kael | Nira | Theron | Reader |
+|--------------|------|-------|------|------|--------|--------|
+| Wren feeds info to Castor Volk | knows (pre-story) | unaware | unaware | unaware | unaware | knows (s01) |
+| Wren's route timing is 7 min slow | knows (s01) | suspects (s01, will see data) | unaware | unaware | unaware | knows (s01) |
+| Wren's Substrate sensitivity is abnormal | unaware (thinks normal) | unaware | unaware | unaware | unaware | subtle hint (s01) |
+| Wren's neck scar = Walker program | unaware | unaware | unaware | unaware | unaware | planted (s01, invisible) |
+| Maren leaves roof unlocked for Wren | knows (pre-story) | knows (pre-story) | unaware | unaware | unaware | knows (s01) |
+| Maren tracks runner timing | knows (pre-story) | knows (pre-story) | unaware | unaware | unaware | knows (s01) |
+| Maren's Walker program supply runs | unaware | knows (pre-story) | unaware | unaware | unaware | not yet |
+| Kael is Walker Subject 7 | unaware | unaware | knows (pre-story) | unaware | unaware | not yet |
+| Wren is Subject 23-Discarded | unaware | unaware | unaware | unaware | unaware | not yet |
+| Castor knows about Wren's scar | unaware | unaware | unaware | unaware | unaware | not yet |
+| The Substrate's true nature (reaching, not attacking) | unaware | unaware | unaware | unaware | unaware | not yet |
 
 ### Legend
 - **knows (sN)**: learned this fact in scene N
@@ -24,7 +34,8 @@
 
 | Scene | Info/Secret | From | To | Method | Accurate? |
 |-------|-----------|------|-----|--------|-----------|
-| | | | | told / overheard / discovered / deduced / lied | yes / partial / false |
+| s01 | Maren's eastern dock schedule + 2 ship names + arrival window | Wren | Castor Volk (via dead-drop) | dead-drop (written note) | yes |
+| s01 | Wren's route was 7 min slow | Route-clock (system) | Maren (will see in morning) | discovered (automated logging) | yes |
 
 ## Consistency Rules
 
@@ -32,4 +43,8 @@
 
 | Rule | Reason | Violated? |
 |------|--------|-----------|
-| | | |
+| Wren must NOT know his scar is from the Walker program before Ch 24 | Revelation depends on "Subject 23-Discarded" line | No |
+| Maren must NOT know about the dead-drops before Ch 10-11 | Betrayal cascade requires accumulated discrepancies | No |
+| Kael must NOT appear before Ch 4 | POV rotation — his introduction is a separate beat | No |
+| No character may reference the Substrate's true nature before Ch 21 (partial) / Ch 35 (full) | Puzzle architecture — revelation is earned | No |
+| Castor's knowledge of the scar must NOT be revealed to reader before Ch 6 | The "interesting scar" comment is the reader's first clue | No |

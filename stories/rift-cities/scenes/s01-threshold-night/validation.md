@@ -41,6 +41,12 @@
 - [x] **SHOW_NOT_TELL**: Emotional states are demonstrated through behavior/dialogue, not narrated directly (exceptions: POV internal monologue, used sparingly)
 - [x] **NO_EXPOSITION_DUMP**: World/backstory information is delivered through action, dialogue, or character thought — never as narrator explanation
 
+## Reader Engagement Checks
+
+- [x] **COMPETENCE_MOMENT**: At least one character deploys their specific intelligence to solve a problem — Wren reads body language (Gren's hands, Oda's shoulders, patrol's eye lines) to navigate the market in real time, adjusting routes based on social threat assessment
+- [x] **HUMOR_OR_WARMTH**: At least one moment of character-voice humor — "Stupid had never been profitable," Sull's commitment to not giving a damn, Temmer's "good robbery," the patrol observation ("nobody dangerous ever looked down")
+- [x] **IMPOSTOR_TENSION**: At least one character is performing / hiding their true nature — Wren performing "cheerful useful kid" while executing a dead-drop betrayal. The entire run is a performance of normalcy over self-loathing.
+
 ## Tracking (fill before marking checks above)
 
 ### Seeds Planted This Chapter
@@ -50,6 +56,7 @@
 | Dead-drop in alley (folded paper behind loose stone) | Ch 10-11 — betrayal exposed | Just part of the run, one paragraph of motion |
 | Possession-counting ritual (knife, bread, glass, rope, coin) | Ch 30 — ritual breaks, hands shake too hard | Characterization beat — street kid keeping inventory |
 | Gradient hum felt physically in bones/breastbone | Ch 24-25 (discard revelation), Ch 37 (calibration point) | Normal Threshold sensation everyone supposedly feels |
+| Substrate Echo — "loneliness not his own," pressure behind breastbone, pulse that doesn't match | Ch 21 (Nira sees the Substrate's pain), Ch 35 (reconnection), Ch 37 (Wren calibrates) | Dismissed as empty stomach / tiredness. Reader collects echoes across POVs. |
 | Neck scar briefly touched (pushing hair back) | Ch 4 (Kael mirrors), Ch 6 (Castor comments), Ch 24 ("Subject 23-Discarded") | Just a physical tic, a kid pushing hair from his face |
 | Route timing discrepancy (7 minutes slow) | Ch 2 (Maren notices, doesn't ask), Ch 10-11 (pattern of discrepancies) | Mundane job performance concern |
 | Coat that appeared on ladder rung (unnamed gift from Maren) | Ch 14-15 (relationship named), Ch 38 (Maren names the next kid on day one) | Just a coat he won't ask about |
@@ -91,6 +98,6 @@
 
 ## Validation Result
 
-- **Total checks**: 20
-- **Passed**: 20
+- **Total checks**: 23
+- **Passed**: 23
 - **Status**: `PASS`

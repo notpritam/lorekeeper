@@ -37,3 +37,12 @@
 - **Habits/Rituals**: 
 - **Skills/Talents**: 
 - **Vices**: 
+
+## Reader Engagement Role
+
+<!-- Every major character should serve at least one of these functions for the reader. -->
+
+- **Competence type**: <!-- What kind of intelligence do they deploy? (social / strategic / combat / analytical / creative) When is their set-piece scene where they shine? -->
+- **Humor function**: <!-- Do they carry humor? What is the humor masking? When the humor stops, what does the silence signal? -->
+- **Performance vs. reality**: <!-- What mask are they wearing? For whom? When does it crack? This creates impostor-tension in every scene they appear in. -->
+- **Reader's evolving perception**: <!-- How should the reader feel about this character at Act 1 vs. Act 2 vs. Act 3? The best characters are liked → tested → loved, or trusted → doubted → understood. -->
