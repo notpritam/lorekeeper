@@ -11,15 +11,20 @@ A local story management workbench that maintains narrative consistency. Stories
 
 | Command | Purpose |
 |---------|---------|
-| `/story-status` | Assess progress, show next scene, list issues |
-| `/write-scene {slug}` | Full scene creation workflow (context → brief → draft) |
-| `/update-state {scene}` | Post-write: update character states, knowledge matrix, promises, threads, timeline, STATUS.md |
-| `/check-consistency` | Full audit across entire story |
-| `/review-scene {scene}` | Quality/pacing/voice review of a scene |
+| `/story-status` | Assess progress, git state, show next scene + hook, list issues |
+| `/write-scene {slug}` | Full scene creation workflow (branch → context → brief → draft → validate) |
+| `/update-state {scene}` | Post-write: update states, knowledge matrix, promises, threads, timeline, merge branch |
+| `/check-consistency` | Full audit: knowledge, world rules, POV, hooks, puzzle architecture |
+| `/review-scene {scene}` | Quality/pacing/voice/hook review of a scene |
 | `/expand-character {name}` | Fill in template files (appearance, arc, relationships) |
-| `/story-init {name}` | Bootstrap a new story from templates |
+| `/story-init {name}` | Bootstrap a new story from templates (includes git branch + validation setup) |
 
-**Standard writing loop**: `story-status` → `write-scene` → `validate` → `update-state` → `check-consistency`
+**Standard writing loop**:
+```
+/story-status → /write-scene {slug} → /review-scene {slug} → /update-state {slug} → /check-consistency
+```
+
+Each `/write-scene` creates a chapter branch. `/update-state` merges it to the story trunk after validation passes.
 
 ## Git Workflow
 
