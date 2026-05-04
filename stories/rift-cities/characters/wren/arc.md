@@ -1,36 +1,40 @@
-# {Character Name} — Arc
+# Wren — Arc
 
 ## Arc Type
 
-<!-- positive change / flat (tests the world) / negative fall / corruption / disillusionment -->
-
-**Type**: 
+**Type**: Positive change — invisible to essential (useful tool to irreplaceable person)
 
 ## Arc Trajectory
 
 | Stage | Description | Triggered By |
 |-------|-------------|-------------|
-| **Starting State** | <!-- who they are at the beginning --> | |
-| **Catalyst** | <!-- what disrupts their status quo --> | |
-| **Resistance** | <!-- how they resist change --> | |
-| **Midpoint Shift** | <!-- what forces them to reconsider --> | |
-| **Escalation** | <!-- stakes get personal --> | |
-| **Dark Night** | <!-- lowest point, greatest doubt --> | |
-| **Climactic Choice** | <!-- the defining decision --> | |
-| **Ending State** | <!-- who they become --> | |
+| **Starting State** | Useful kid. Earns belonging through service. The charm, the speed, the chatter — all performance designed to make people keep him. Counts his possessions every night (the ritual of someone who expects to lose everything). Defines worth entirely through function: what he can do, who he can serve, how indispensable he can make himself. | Abandoned before memory. Every relationship since has been conditional. Maren's orbit is the most stability he's had — and even that is framed as employment, not family. |
+| **Catalyst** | The rival's betrayal is exposed. His careful system of being useful to everyone collapses — he can't serve both Maren and the rival. The information he's been feeding puts Nira at risk. His survival strategy directly endangers someone he's already decided is family. | Ch 10-11 — the rival escalates demands about the corruption surge. Wren's choice: protect Nira (and lose the rival's protection) or deliver (and lose himself). He chooses Nira. |
+| **Resistance** | Doubles down on usefulness. Tries to hold the group together through service — running messages, bridging conflicts, being the one everyone can talk to. Classic compensation: if I'm useful enough, they won't notice I'm breaking. | The Lie: "I'm only worth what I can do." Every moment of not being useful triggers the abandonment terror. |
+| **Midpoint Shift** | The mask drops. In a quiet moment with Nira, he says it aloud for the first time: "What happens when I'm not useful anymore?" The fear spoken. And Nira's response doesn't fix it but cracks the frame: "You're just... ours." He doesn't understand the word. But it sits in him like a coal. | Ch 20 — the first time someone has responded to his fear with belonging rather than a task. He doesn't believe it yet. But he heard it. |
+| **Escalation** | Learns he's a Walker program discard. "Subject 23-Discarded." The scar on his neck is where they cut something out. He was tested, found non-viable, and dumped on the streets like broken product. His earliest memories — the white rooms, the cold, the woman's voice saying "non-viable" — are real. He's not a survivor. He's leftovers. | Ch 24-25 — everything he built his identity on (clever, fast, resourceful, self-made) is recontextualized as coping mechanisms of a damaged child. The ritual breaks — he tries to count his possessions and his hands shake too hard. |
+| **Dark Night** | Nearly leaves. Packs his things. Goes to the rooftop. Looks at the group — broken, beautiful people who chose each other — and concludes he doesn't belong. He can't fight, sense, channel, or plan. He's just a street kid in over his head. The Lie screams at full volume: worthless, they'll leave you, leave first. | Ch 30 — the oldest coping mechanism: run before they can discard you. Leave before you're left. |
+| **Climactic Choice** | Stays. Not because he's needed. Not because he's useful. Because Kael sits next to him and names the truth: "The program couldn't make you into a weapon. That's not failure. That's the only thing about either of us that worked right." He stays because he matters, not because he functions. | Ch 30 — he unpacks. Doesn't count his possessions. For the first time, can't remember why he started. |
+| **Ending State** | Becomes the calibration point. The three states of Substrate flow through him — because the program's failure to limit him is what made him sensitive to ALL states. The "failure" is the key. He holds unity because he was never sealed into one thing. After: stays in Threshold, makes connections between factions, is essential — not because he earns it, but because he IS it. | Ch 37 (climax) and Ch 38 (aftermath) — "Just Wren." "That's enough." |
 
 ## What Specifically Changes
 
-<!-- Be precise. Not "they grow" — what belief shifts? What behavior stops? What new capacity emerges? -->
-
-- **Before**: 
-- **After**: 
-- **The moment it turns**: 
+- **Before**: "I'm only worth what I can do for people. If I stop being useful, I stop existing." Worth is earned. Belonging is purchased through service. The ritual of counting possessions — keeping inventory of a life that could be taken at any moment. Identity built on function, not self.
+- **After**: "You don't earn a place in someone's heart. You're given one because you matter." Worth is inherent. Belonging is given. The counting stops because the possessions don't define him anymore. Identity built on being, not doing. The "failure" — never being sealed into one thing — is his greatest gift.
+- **The moment it turns**: Two moments. The emotional turn: Ch 30, when Kael sits next to him and he stays. He doesn't count his possessions that night. The Lie is dying. The cosmic turn: Ch 37, when the three states flow through him and he holds them all — not because he's powerful, but because the program failed to make him into just one thing. The kid they threw away becomes the key to everything.
 
 ## Arc Milestones by Chapter
 
-<!-- Track where arc beats land in the actual story -->
-
 | Chapter/Scene | Arc Beat | What Happens |
 |---------------|----------|-------------|
-| | | |
+| Ch 1 | Starting state — the useful kid | Running a job through Threshold. Charming, fast, in his element. The dead-drop for the rival is one paragraph — the performance of usefulness operating on multiple levels simultaneously. Counts possessions before sleep. |
+| Ch 6 | The cracks show | Rival's demands escalate. "Interesting scar you've got, little bird." His hand goes involuntarily to his neck. The system of being useful to everyone is unsustainable. He's rattled but buries it. Spots Nira — someone lost, someone he can help. Usefulness reflex kicks in. |
+| Ch 8 | Catalyst adjacent — Nira bond forms | Helps Nira navigate Threshold. Classic Wren: being useful, being the bridge. But the bond forming underneath is real — instant, intense, undeniable. He's decided she's family within hours. He'll never say it. |
+| Ch 10-11 | The rival collapses the system | Chooses to protect Nira over delivering to the rival. His survival strategy fails. He can't be useful to everyone. He has to choose, and choosing means losing. The rival will retaliate. He knows. He does it anyway. |
+| Ch 14 | The convergence — in over his head | Five people, one room. He tries to talk everyone down. Doing what he does — being the bridge. But this is beyond street-level charm. He's operating in a world that's bigger than his toolkit. |
+| Ch 20 | MIDPOINT SHIFT — the mask drops | "What happens when I'm not useful anymore?" Said aloud. To Nira. And she answers: "You're just... ours." He doesn't understand. But the word OURS does something to him that no amount of being useful has ever done. The Lie trembles. |
+| Ch 24-25 | CRISIS — the discard revealed | "Subject 23-Discarded." Kael stares at his scar. Same program. He was tested, failed, and thrown away. The nightmares are real. The white rooms. "Non-viable." He was garbage to them. His self-concept as the clever survivor shatters. The counting ritual breaks — hands shake too hard. |
+| Ch 29 | Receiving protection — Theron's shield | Theron burns himself to protect Wren and Maren. Someone spent their own body to keep him alive. Not because he's useful. Because he matters. He doesn't know how to process this. |
+| Ch 30 | DARK NIGHT — nearly leaves | Packed. Rooftop. Ready to run. The oldest coping mechanism. Then Kael sits next to him. Silence. "The program couldn't make you into a weapon. That's not failure. That's the only thing about either of us that worked right." He unpacks. Doesn't count. Can't remember why he started. |
+| Ch 37 | CLIMACTIC RESOLUTION — the calibration point | Three states of Substrate flow through him. He holds them all. Because the program failed to limit him. Because he was never sealed into one thing. The "discard" is the key. The wound chose its surgeons, and the throwaway child is the one who remembers unity. |
+| Ch 38 | Ending state — enough | Months later. Threshold. Running connections between factions. People feel comfortable around him without knowing why. Someone asks his name. "Wren." "Just Wren?" He smiles. "That's enough." |
