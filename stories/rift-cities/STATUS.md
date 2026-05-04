@@ -33,12 +33,12 @@
 - [x] Tone & narrative tense — Dark, morally complex, earned warmth. Past tense.
 - [x] Substrate's true nature — was one unified energy, war tore it apart, expansion is reconnection attempt not attack
 - [x] Resolution/ending mechanics — journey to epicenter, two-way communication, required party of 5 archetypes, complications, aftermath
-- [ ] Walker program details (success rate, how many, physical tells)
-- [ ] Named nations and their politics
-- [ ] Power/magic system details (who can access, cost, limits)
-- [ ] Tech level and capabilities
+- [x] Walker program details — success rate (1/8), 60 produced, physical tells, process stages, leadership (Dr. Sera Vos), discards system
+- [x] Named nations and their politics — Veldrath, Selvarine Accord, Thornmarch, Grauholt Compact, Ashspine Confederations, The Scathe
+- [x] Power/magic system details — stamina-based, 6 magic types, eldritch temptation mechanics, limitations (no mind control, no resurrection, no time)
+- [x] Tech level and capabilities — late industrial (1890-1920), firearms/steam/telegraph/dirigibles, hybrid gradient-tech
 - [x] Main characters (profiles + psychology) — 5 POV characters fully profiled
-- [ ] Named Rift Cities and locations
+- [x] Named Rift Cities and locations — Threshold, Greygate, Pinnacle, Bastion, Hollowreach, Ember's End, Greyhaven
 - [x] Beat sheet / direction — full 38-chapter puzzle-box structure with hidden web, cascade, foreshadowing map
 - [ ] POV rules per character
 
@@ -72,9 +72,9 @@
 
 | Area | Status |
 |------|--------|
-| world/rules.md | in progress (Substrate, corruption, geography, war origin w/ full escalation, fauna, trade, Substrate's true nature, resolution mechanics done. Magic/tech details TBD) |
+| world/rules.md | done (Substrate, corruption, geography, war origin, fauna, trade, magic system, tech level, Walker program, economic/social rules — all filled) |
 | world/cultures.md | template |
-| world/factions/overview.md | in progress (political structure, Wastes factions, trade model, Anti-Expansion Military Order, Eldritch Cults done. Names TBD) |
+| world/factions/overview.md | done (all nations named, governments defined, military/economy/culture detailed, cross-region factions named, antagonists identified) |
 | world/locations/ | none created |
 | timeline/master.md | done (17-event pre-story timeline from unified civilization through present day) |
 | timeline/parallel-timeline.md | template |
