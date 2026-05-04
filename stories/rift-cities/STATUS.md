@@ -44,6 +44,16 @@
 
 ## Last Update
 
+- ALL pre-writing/ideation complete
+- Character files fully populated: profile, psychology, appearance, arc, relationships for all 5 POVs
+- World building complete: rules.md (magic system, tech level, Walker program), factions/overview.md (all nations named)
+- Direction complete: 38-chapter beat sheet with hook map, foreshadowing map, cascade architecture
+- POV rules defined in story.md
+- Validation system + pre-commit hook operational
+- Git branching workflow defined (story trunk → chapter branches)
+
+### Previous milestones:
+
 - Created all 5 POV characters with full profile.md and psychology.md:
   - **Kael** (The Walker, 20) — escaped experiment subject, weapon→person arc
   - **Nira Ashvane** (The Desperate, 17) — Greyhaven refugee, refugee→sage arc
@@ -54,19 +64,19 @@
 
 ## Next Step
 
-- Fill remaining world building TBDs: named nations, power/magic system, tech level, named locations
-- Character arc.md and relationships.md files for all 5 POV characters
-- POV rules per character (voice, restrictions, biases)
+- **Pre-writing phase COMPLETE.** Ready to begin writing.
+- Create `story/rift-cities` branch workflow, then `chapter/s01-threshold-night`
+- Write Chapter 1 (Wren POV, Threshold at night)
 
 ## Character State Coverage
 
 | Character | Profile | Psychology | Appearance | Arc | Relationships | State Files |
 |-----------|---------|------------|------------|-----|---------------|-------------|
-| Kael (Walker) | done | done | done | pending | pending | — |
-| Nira Ashvane (Desperate) | done | done | done | pending | pending | — |
-| Theron Voss (Returned) | done | done | done | pending | pending | — |
-| Maren Calloway (Trader) | done | done | done | pending | pending | — |
-| Wren (Orphan) | done | done | done | pending | pending | — |
+| Kael (Walker) | done | done | done | done | done | — |
+| Nira Ashvane (Desperate) | done | done | done | done | done | — |
+| Theron Voss (Returned) | done | done | done | done | done | — |
+| Maren Calloway (Trader) | done | done | done | done | done | — |
+| Wren (Orphan) | done | done | done | done | done | — |
 
 ## World Building Coverage
 
