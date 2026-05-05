@@ -1,3 +1,10 @@
+---
+about: "Scene brief for s01-threshold-night — goal, conflict, outcome, hook architecture."
+last_updated: "2026-05-05"
+updated_at: "s01"
+change: "Chapter 1 scene files created and validated"
+---
+
 # Scene 1 — Threshold Night
 
 ## Core

@@ -1,3 +1,10 @@
+---
+about: "Faction overview — nations, governments, military structure, cross-region organizations."
+last_updated: "2026-05-05"
+updated_at: "s01"
+change: "All factions defined during pre-writing phase"
+---
+
 # Political Overview — Nations & Factions
 
 ## Magic Lands

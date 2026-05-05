@@ -1,3 +1,10 @@
+---
+about: "Characters present in s01-threshold-night — knowledge state, emotions, what they learn."
+last_updated: "2026-05-05"
+updated_at: "s01"
+change: "Chapter 1 scene files created and validated"
+---
+
 # Scene 1 — Characters Present
 
 ## Characters in Scene

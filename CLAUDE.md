@@ -31,9 +31,42 @@ main                          ← project root (ideation, templates, tooling)
       └── chapter/s{NN}-slug  ← chapter work branch (WIP commits allowed)
 ```
 
-**Pre-commit hook** (`scripts/validate-chapter.sh`) blocks merges to protected branches unless the chapter's `validation.md` passes all 20 checks. WIP commits on chapter branches are free.
+**Pre-commit hook** blocks merges to protected branches unless:
+1. Chapter `validation.md` passes all checks (`scripts/validate-chapter.sh`)
+2. All staged `.md` files have valid metadata frontmatter (`scripts/validate-metadata.sh`)
+
+WIP commits on chapter branches are free (metadata warnings shown but not blocking).
 
 See per-story CLAUDE.md for story-specific branching rules.
+
+## File Metadata System
+
+Every story `.md` file (except CLAUDE.md, README.md, IDEATION.md) **must** have YAML frontmatter:
+
+```yaml
+---
+about: "1-2 sentence description of this file's purpose and contents"
+last_updated: "YYYY-MM-DD"
+updated_at: "s01"
+change: "Brief note on what changed in the last edit"
+---
+```
+
+**Fields:**
+- `about` — What this file is. Written once, updated if the file's role changes.
+- `last_updated` — ISO date of last edit.
+- `updated_at` — Scene reference that triggered the update (`s01`, `s02`, `init`, `template`).
+- `change` — What specifically changed. Keeps the edit trail human-readable.
+
+**Rules:**
+- Every file edit must update `last_updated`, `updated_at`, and `change`.
+- The `/update-state` workflow must touch metadata on every file it modifies.
+- `scripts/validate-metadata.sh` checks all files for valid frontmatter.
+- `scripts/validate-metadata.sh stories/{name}` checks a specific story + runs staleness detection.
+- The pre-commit hook enforces metadata on protected branches.
+- Template files use `updated_at: "template"`.
+
+**Staleness detection:** Files like STATUS.md, knowledge-matrix.md, log.md, and master.md should be updated every scene. The validator flags files whose `updated_at` doesn't match the latest scene.
 
 ## Project Structure
 
@@ -96,6 +129,7 @@ When generating or reviewing a scene, load these files:
 4. Update `consistency/threads.md` with thread progress
 5. Update `timeline/master.md` with events
 6. Run a consistency check against `world/rules.md`
+7. Update frontmatter metadata (`last_updated`, `updated_at`, `change`) on every file touched
 
 ### Consistency Checking
 When asked to check consistency:

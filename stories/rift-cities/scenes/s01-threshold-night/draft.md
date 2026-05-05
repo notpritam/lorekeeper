@@ -1,3 +1,10 @@
+---
+about: "Prose draft for s01-threshold-night."
+last_updated: "2026-05-05"
+updated_at: "s01"
+change: "Chapter 1 written — Wren POV, Threshold Night, ~3650 words"
+---
+
 # Chapter 1 — Threshold Night
 
 The package was warm against his ribs and the city was singing.

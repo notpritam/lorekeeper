@@ -1,3 +1,10 @@
+---
+about: "Template for scene character tracking."
+last_updated: "2026-05-05"
+updated_at: "template"
+change: "Template created with reader engagement and puzzle-box architecture sections"
+---
+
 # Scene {N} — Characters Present
 
 ## Characters in Scene

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "de4254c7-2e12-49d4-9344-7f8aeeda6e1a",
+    "type": "highlight",
+    "chapterScene": "s01-the-dawn-patrol",
+    "startOffset": 0,
+    "endOffset": 26,
+    "selectedText": "Itachi knew it was penance",
+    "color": "#fbbf24",
+    "createdAt": 1777933443074
+  },
+  {
+    "type": "highlight",
+    "chapterScene": "s01-the-dawn-patrol",
+    "startOffset": 13,
+    "endOffset": 27,
+    "selectedText": "ave followed u",
+    "color": "#34d399",
+    "id": "44068355-57ba-4cb3-8b89-5b5831fa3b06",
+    "createdAt": 1777935310105
+  },
+  {
+    "type": "highlight",
+    "chapterScene": "s01-the-dawn-patrol",
+    "startOffset": 78,
+    "endOffset": 272,
+    "selectedText": "top hearing them. Thank you. Thank you for intervening in the system he ran. Thank you for being the exception to the rule he enforced. The merchant would go home tonight and tell his wife that Uchiha Itachi was a fair man, and both of them would mean it, and neither of them would consider that a fa",
+    "color": "#fbbf24",
+    "id": "77d4a9c8-d99f-45aa-aa3d-c2b42a2be00b",
+    "createdAt": 1777935313212
+  },
+  {
+    "type": "highlight",
+    "chapterScene": "s01-the-dawn-patrol",
+    "startOffset": 246,
+    "endOffset": 263,
+    "selectedText": "m would consider",
+    "color": "#fbbf24",
+    "id": "997d3b46-e2df-4529-b3b3-8afd99f3fb1a",
+    "createdAt": 1777935316142
+  },
+  {
+    "type": "highlight",
+    "chapterScene": "s01-the-dawn-patrol",
+    "startOffset": 42,
+    "endOffset": 70,
+    "selectedText": "was not the same as justice.",
+    "color": "#fbbf24",
+    "id": "810cf33e-80fe-4119-b9e1-ee6469a5e89d",
+    "createdAt": 1777935323882
+  }
+]

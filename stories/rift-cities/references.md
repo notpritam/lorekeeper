@@ -1,3 +1,10 @@
+---
+about: "Reference works and structural inspirations."
+last_updated: "2026-05-05"
+updated_at: "s01"
+change: "30+ reference works catalogued"
+---
+
 # Reference Works — The Rift Cities
 
 Works researched for inspiration on dimensional layer mechanics. Grouped by relevance to our core concept: overlapping layers with different physics, cities at seams, rare crossers, layers collapsing.

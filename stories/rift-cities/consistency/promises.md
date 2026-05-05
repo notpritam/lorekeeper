@@ -1,3 +1,10 @@
+---
+about: "Foreshadowing tracker — every planted seed, target payoff, current status."
+last_updated: "2026-05-05"
+updated_at: "s01"
+change: "11 promises planted (P001-P011) after s01"
+---
+
 # Foreshadowing & Promise Tracker
 
 <!-- Every setup must have a payoff. Every Chekhov's gun must fire. -->

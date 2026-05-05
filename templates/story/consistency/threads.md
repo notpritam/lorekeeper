@@ -1,3 +1,10 @@
+---
+about: "Thread tracker — ongoing narrative threads, states, target resolutions, intersections."
+last_updated: "2026-05-05"
+updated_at: "template"
+change: "Template created with reader engagement and puzzle-box architecture sections"
+---
+
 # Plot Thread Tracker
 
 <!-- Every storyline — main or sub — tracked as a thread. -->

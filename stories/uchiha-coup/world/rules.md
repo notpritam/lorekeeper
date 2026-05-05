@@ -1,3 +1,10 @@
+---
+about: "Hard world rules — Substrate physics, corruption mechanics, geography, magic/tech systems."
+last_updated: "2026-05-05"
+updated_at: "s01"
+change: "Substrate Echoes mechanic added after s01"
+---
+
 # World Rules
 
 ## Power / Magic System

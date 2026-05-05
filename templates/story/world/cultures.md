@@ -1,3 +1,10 @@
+---
+about: "Cultural details for regions and peoples."
+last_updated: "2026-05-05"
+updated_at: "template"
+change: "Template created with reader engagement and puzzle-box architecture sections"
+---
+
 # Cultures
 
 <!-- One section per distinct culture in the story world. -->

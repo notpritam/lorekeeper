@@ -1,3 +1,10 @@
+---
+about: "Parallel timeline — tracks simultaneous events across POV characters within the same time window."
+last_updated: "2026-05-05"
+updated_at: "s01"
+change: "Initial template — not yet populated"
+---
+
 # Parallel Timeline
 
 <!-- For multiple POVs: what each character is doing at the same time. -->

@@ -1,3 +1,10 @@
+---
+about: "Consistency issue log — problems found and resolved during audits."
+last_updated: "2026-05-05"
+updated_at: "template"
+change: "Template created with reader engagement and puzzle-box architecture sections"
+---
+
 # Consistency Log
 
 <!-- AI-flagged and manually-flagged inconsistencies. -->

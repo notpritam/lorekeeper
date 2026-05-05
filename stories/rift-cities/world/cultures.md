@@ -1,3 +1,10 @@
+---
+about: "Cultural details for regions and peoples."
+last_updated: "2026-05-05"
+updated_at: "s01"
+change: "Initial template — not yet populated"
+---
+
 # Cultures
 
 <!-- One section per distinct culture in the story world. -->

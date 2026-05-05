@@ -1,3 +1,10 @@
+---
+about: "Master timeline — all events in chronological order, pre-story through current scene."
+last_updated: "2026-05-05"
+updated_at: "template"
+change: "Template created with reader engagement and puzzle-box architecture sections"
+---
+
 # Master Timeline
 
 ## Chronological Event Log

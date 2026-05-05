@@ -1,3 +1,10 @@
+---
+about: "Story bible for stories/rift-cities/story.md — premise, theme, tone, POV rules, voice guidelines."
+last_updated: "2026-05-05"
+updated_at: "s01"
+change: "Story bible complete — POV rules, voice guidelines defined"
+---
+
 # The Rift Cities
 
 ## Premise

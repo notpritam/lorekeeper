@@ -157,7 +157,7 @@ if [ $# -gt 0 ]; then
     done
 else
     # Check all staged validation.md files in the rift-cities story
-    STAGED_FILES=$(git diff --cached --name-only 2>/dev/null | grep 'stories/rift-cities/scenes/.*/validation.md' || true)
+    STAGED_FILES=$(git diff --cached --name-only 2>/dev/null | grep 'stories/rift-cities/scenes/s[0-9].*/validation.md' || true)
 
     if [ -z "$STAGED_FILES" ]; then
         echo ""

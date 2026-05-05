@@ -1,3 +1,10 @@
+---
+about: "Foreshadowing tracker — every planted seed, target payoff, current status."
+last_updated: "2026-05-05"
+updated_at: "template"
+change: "Template created with reader engagement and puzzle-box architecture sections"
+---
+
 # Foreshadowing & Promise Tracker
 
 <!-- Every setup must have a payoff. Every Chekhov's gun must fire. -->

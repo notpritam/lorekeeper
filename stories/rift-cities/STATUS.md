@@ -1,3 +1,10 @@
+---
+about: "Living progress tracker for stories/rift-cities/STATUS.md — scenes written, current state, next steps, coverage gaps."
+last_updated: "2026-05-05"
+updated_at: "s01"
+change: "Chapter 1 complete — 1/38 scenes, 3650 words"
+---
+
 # Story Status — The Rift Cities
 
 ## Progress

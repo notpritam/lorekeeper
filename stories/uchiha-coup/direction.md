@@ -1,3 +1,10 @@
+---
+about: "Beat sheet and pacing plan for stories/uchiha-coup/direction.md — chapter structure, hook map, tension arcs."
+last_updated: "2026-05-05"
+updated_at: "s01"
+change: "38-chapter beat sheet with hook map and foreshadowing architecture"
+---
+
 # Story Direction
 
 ## Story Structure

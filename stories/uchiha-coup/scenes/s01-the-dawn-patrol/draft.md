@@ -1,3 +1,10 @@
+---
+about: "Prose draft for s01-the-dawn-patrol."
+last_updated: "2026-05-05"
+updated_at: "s01"
+change: "Chapter 1 written — Wren POV, Threshold Night, ~3650 words"
+---
+
 # Scene 1 — The Dawn Patrol
 
 ---

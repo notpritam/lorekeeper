@@ -1,3 +1,10 @@
+---
+about: "Master timeline — all events in chronological order, pre-story through current scene."
+last_updated: "2026-05-05"
+updated_at: "s01"
+change: "Story event #18 added — Wren's delivery run"
+---
+
 # Master Timeline
 
 ## Chronological Event Log

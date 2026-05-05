@@ -1,3 +1,10 @@
+---
+about: "Consistency issue log — problems found and resolved during audits."
+last_updated: "2026-05-05"
+updated_at: "s01"
+change: "s01 consistency check — no issues found"
+---
+
 # Consistency Log
 
 <!-- AI-flagged and manually-flagged inconsistencies. -->

@@ -1,3 +1,10 @@
+---
+about: "Hard world rules — Substrate physics, corruption mechanics, geography, magic/tech systems."
+last_updated: "2026-05-05"
+updated_at: "template"
+change: "Template created with reader engagement and puzzle-box architecture sections"
+---
+
 # World Rules
 
 <!-- Hard constraints the story must obey. If a scene violates these, it's an inconsistency. -->

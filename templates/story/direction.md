@@ -1,3 +1,10 @@
+---
+about: "Beat sheet and pacing plan for templates/story/direction.md — chapter structure, hook map, tension arcs."
+last_updated: "2026-05-05"
+updated_at: "template"
+change: "Template created with reader engagement and puzzle-box architecture sections"
+---
+
 # Story Direction
 
 ## Story Structure

@@ -1,3 +1,10 @@
+---
+about: "Who knows what — tracks character knowledge state across all scenes for POV discipline."
+last_updated: "2026-05-05"
+updated_at: "s01"
+change: "Initialized with 11 secrets, 5 consistency rules after s01"
+---
+
 # Knowledge Matrix
 
 <!-- WHO KNOWS WHAT — the #1 source of inconsistencies in fiction. -->

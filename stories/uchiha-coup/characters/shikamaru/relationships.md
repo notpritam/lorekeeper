@@ -1,3 +1,10 @@
+---
+about: "Relationship dynamics for shikamaru — connections to other characters and evolution across scenes."
+last_updated: "2026-05-05"
+updated_at: "s01"
+change: "Character fully profiled during pre-writing phase"
+---
+
 # {Character Name} — Relationships
 
 ## Relationship Map

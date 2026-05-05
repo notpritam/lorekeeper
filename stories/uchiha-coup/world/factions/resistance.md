@@ -1,3 +1,10 @@
+---
+about: "Story file — resistance."
+last_updated: "2026-05-05"
+updated_at: "s01"
+change: "Metadata added"
+---
+
 # Faction — The Will of Fire (Underground Resistance)
 
 ## Identity

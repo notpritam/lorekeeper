@@ -18,11 +18,12 @@ story/rift-cities              ← story trunk (protected)
 1. **Start a chapter**: `git checkout -b chapter/s{NN}-{slug}` from `story/rift-cities`
 2. **Write freely**: Commit WIP drafts as often as needed. Pre-commit hook allows free commits on chapter branches.
 3. **Validate**: Run `bash scripts/validate-chapter.sh stories/rift-cities/scenes/s{NN}-{slug}/validation.md` — must PASS
-4. **Mark complete**: Set validation.md status to `PASS`, fill all tracking tables
-5. **Merge to story trunk**: `git checkout story/rift-cities && git merge chapter/s{NN}-{slug}`
-   - Pre-commit hook runs FULL validation on merge commits to protected branches
-   - Merge is BLOCKED if any validation check is `[ ]`
-6. **Rollback**: If a chapter needs rework after merge, revert the merge commit. The chapter branch still exists for reference.
+4. **Metadata**: Run `bash scripts/validate-metadata.sh stories/rift-cities` — all files must have valid frontmatter
+5. **Mark complete**: Set validation.md status to `PASS`, fill all tracking tables
+6. **Merge to story trunk**: `git checkout story/rift-cities && git merge chapter/s{NN}-{slug}`
+   - Pre-commit hook runs FULL validation + metadata check on merge to protected branches
+   - Merge is BLOCKED if any validation check is `[ ]` or metadata is missing
+7. **Rollback**: If a chapter needs rework after merge, revert the merge commit. The chapter branch still exists for reference.
 
 ### Protected Branches
 

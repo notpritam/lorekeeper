@@ -1,3 +1,10 @@
+---
+about: "Thread tracker — ongoing narrative threads, states, target resolutions, intersections."
+last_updated: "2026-05-05"
+updated_at: "s01"
+change: "8 threads opened (T001-T008) after s01"
+---
+
 # Plot Thread Tracker
 
 <!-- Every storyline — main or sub — tracked as a thread. -->

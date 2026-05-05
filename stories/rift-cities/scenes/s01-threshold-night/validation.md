@@ -1,3 +1,10 @@
+---
+about: "Validation checklist for s01-threshold-night — all checks must pass before merge."
+last_updated: "2026-05-05"
+updated_at: "s01"
+change: "Chapter 1 scene files created and validated"
+---
+
 # Chapter Validation — Scene 1
 
 > This file MUST have all checks marked `[x]` before the chapter branch can be merged.

@@ -1,3 +1,10 @@
+---
+about: "Who knows what — tracks character knowledge state across all scenes for POV discipline."
+last_updated: "2026-05-05"
+updated_at: "template"
+change: "Template created with reader engagement and puzzle-box architecture sections"
+---
+
 # Knowledge Matrix
 
 <!-- WHO KNOWS WHAT — the #1 source of inconsistencies in fiction. -->

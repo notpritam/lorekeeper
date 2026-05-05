@@ -1,3 +1,10 @@
+---
+about: "Template for new faction entries."
+last_updated: "2026-05-05"
+updated_at: "template"
+change: "Template created with reader engagement and puzzle-box architecture sections"
+---
+
 # Faction — {Name}
 
 ## Identity

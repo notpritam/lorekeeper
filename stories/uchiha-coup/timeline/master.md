@@ -1,3 +1,10 @@
+---
+about: "Master timeline — all events in chronological order, pre-story through current scene."
+last_updated: "2026-05-05"
+updated_at: "s01"
+change: "Story event #18 added — Wren's delivery run"
+---
+
 # Master Timeline
 
 ## Chronological Event Log
@@ -19,6 +26,10 @@
 |---|--------------|-------|--------------------|---------:|-------|---------|---------------|-----------|
 | 7 | Day 1, pre-dawn | Itachi's dawn patrol | Itachi, patrol officers, merchant | Konoha streets | Daily routine | Itachi stops officer harassment, summoned to tower | Itachi alerted to border incident | s01 |
 | 8 | Day 1, pre-dawn | Akatsuki scout captured at northern border | Border unit, Deidara (TBD) | Northern border | Akatsuki reconnaissance | Intruder captured with knowledge of "the night of the transition" | Catalyst — forces regime response | s01 (referenced) |
+| 9 | Day 1, morning | Sasuke's Academy day — history lesson on the transition | Sasuke, Iruka, Kiba, classmates | Konoha Academy | Academy curriculum | Iruka teaches sanitized history; Kiba asks about Third Hokage's death; Sasuke notices Iruka's hesitation | Sasuke begins questioning official narrative | s02 |
+| 10 | Day 1, midday | Sasuke sparring — Takumi drops his guard | Sasuke, Takumi, Tekka | Academy training ground | Taijutsu class | Sasuke wins a match his opponent chose to lose | Sasuke sees the hollow privilege of his name | s02 |
+| 11 | Day 1, afternoon | Sasuke observes Naruto training behind the fence | Sasuke, Naruto (observed), handlers | Academy east wing | Sasuke takes the long route | Sees Naruto's unusual kunai force and his calibration to handlers | First seed of Sasuke-Naruto connection | s02 |
+| 12 | Day 1, evening | Sasuke overhears elders discussing Jinchuriki instability | Sasuke (eavesdropping), Yakumi, unnamed elder | Uchiha compound admin wing | Chance — door ajar | Sasuke learns Naruto's chakra is spiking and Fugaku ordered an assessment | Sasuke has intelligence he doesn't yet understand | s02 |
 
 ## Key Dates
 

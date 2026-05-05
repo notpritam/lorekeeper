@@ -1,3 +1,10 @@
+---
+about: "Character profile for theron — identity, voice, mannerisms, and narrative role."
+last_updated: "2026-05-05"
+updated_at: "s01"
+change: "Character fully profiled during pre-writing phase"
+---
+
 # Theron
 
 ## Identity

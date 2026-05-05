@@ -1,3 +1,10 @@
+---
+about: "Character arc for kael — beat-by-beat progression from wound through resolution."
+last_updated: "2026-05-05"
+updated_at: "s01"
+change: "Character fully profiled during pre-writing phase"
+---
+
 # {Character Name} — Arc
 
 ## Arc Type

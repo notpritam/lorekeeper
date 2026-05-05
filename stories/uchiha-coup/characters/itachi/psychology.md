@@ -1,3 +1,10 @@
+---
+about: "Psychological profile for itachi — wound, lie, want, need, coping patterns, and secrets."
+last_updated: "2026-05-05"
+updated_at: "s01"
+change: "Character fully profiled during pre-writing phase"
+---
+
 # Uchiha Itachi — Psychology
 
 ## Wound / Lie / Want / Need

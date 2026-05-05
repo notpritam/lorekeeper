@@ -1,3 +1,10 @@
+---
+about: "Template for scene validation checklists."
+last_updated: "2026-05-05"
+updated_at: "template"
+change: "Template created with reader engagement and puzzle-box architecture sections"
+---
+
 # Chapter Validation — Scene {N}
 
 > This file MUST have all checks marked `[x]` before the chapter branch can be merged.

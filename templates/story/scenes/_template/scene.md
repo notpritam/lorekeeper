@@ -1,3 +1,10 @@
+---
+about: "Template for scene briefs — goal, conflict, outcome, hook architecture."
+last_updated: "2026-05-05"
+updated_at: "template"
+change: "Template created with reader engagement and puzzle-box architecture sections"
+---
+
 # Scene {N} — {Scene Title}
 
 ## Core

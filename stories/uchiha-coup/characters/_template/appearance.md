@@ -1,3 +1,10 @@
+---
+about: "Template for character appearance files. Copy when creating a new character."
+last_updated: "2026-05-05"
+updated_at: "template"
+change: "Template created with reader engagement and puzzle-box architecture sections"
+---
+
 # {Character Name} — Appearance
 
 ## Locked (do not change without plot reason)
