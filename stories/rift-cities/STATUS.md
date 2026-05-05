@@ -1,8 +1,8 @@
 ---
 about: "Living progress tracker for stories/rift-cities/STATUS.md — scenes written, current state, next steps, coverage gaps."
 last_updated: "2026-05-05"
-updated_at: "s01"
-change: "Chapter 1 complete — 1/38 scenes, 3650 words"
+updated_at: "s02"
+change: "Chapter 2 complete — 2/38 scenes, 6750 words total"
 ---
 
 # Story Status — The Rift Cities
@@ -10,10 +10,10 @@ change: "Chapter 1 complete — 1/38 scenes, 3650 words"
 ## Progress
 
 - **Phase**: Writing — Act 1 (The Convergence)
-- **Scenes written**: 1 / 38
+- **Scenes written**: 2 / 38
 - **Current act**: Act 1 — Opening Image
-- **Completion**: ~3%
-- **Word count**: 3,650 (target: 100,000+)
+- **Completion**: ~5%
+- **Word count**: 6,750 (target: 100,000+)
 
 ## Ideation Checklist
 
@@ -51,12 +51,16 @@ change: "Chapter 1 complete — 1/38 scenes, 3650 words"
 
 ## Last Update
 
-- **Chapter 1 written**: "Threshold Night" (Wren POV) — 3,650 words, validation PASS (23/23)
-- Dead-drop betrayal thread planted. Possession-counting ritual established. Substrate sensitivity introduced as "normal." Neck scar planted. Route timing discrepancy as hook.
-- 11 foreshadowing promises planted (P001–P011, including Substrate Echo)
-- 8 threads opened/tracked (T001–T008)
-- Knowledge matrix initialized with 11 key secrets and their per-character awareness
-- Wren state file created (state/s01.md)
+- **Chapter 2 written**: "The Broker" (Maren POV) — ~3,100 words, validation PASS (23/23)
+- Same night as Ch 1, seen from above. Maren notices Wren's timing, doesn't investigate. Reviews cargo manifest with Walker-program items she can't decode. Files both without action.
+- 5 new promises planted (P012–P016): cargo manifest, "no children" rule, Aldric's lamp, "standard frontier equipment" phrase, frontier economic traces
+- P005 (route timing) reinforced — reader now has dramatic irony (both sides visible)
+- 4 threads advanced: T001, T002 (KEYSTONE — blindspot demonstrated), T005 (Walker program trace planted), T007 (bond seen from inside)
+- Maren state file created (state/s02.md)
+
+### Previous milestones:
+
+- **Chapter 1**: "Threshold Night" (Wren POV) — 3,650 words. 11 promises planted, 8 threads opened.
 
 ### Previous milestones:
 
@@ -70,9 +74,9 @@ change: "Chapter 1 complete — 1/38 scenes, 3650 words"
 
 ## Next Step
 
-- **Write Chapter 2** — Maren POV, same night from above. She sees Wren's timing. Doesn't investigate. We see her world: the network, the deals, the exhaustion. The cargo manifest with undecodable items (Walker program adjacent).
-- Hook type: Hitchcock Bomb (cargo manifest reader can't decode, Maren doesn't inspect)
-- Tension: 3 (setup/character)
+- **Write Chapter 3** — Nira POV. Leaving Greyhaven. The expansion is killing her home. The elders send her out with a sealed package. Theme stated: "The wound doesn't heal by understanding it. It heals when someone is brave enough to touch it."
+- Hook type: Revelation (the elder is crying — why?)
+- Tension: 4 (stakes established — her home is dying)
 
 ## Character State Coverage
 
@@ -81,7 +85,7 @@ change: "Chapter 1 complete — 1/38 scenes, 3650 words"
 | Kael (Walker) | done | done | done | done | done | — |
 | Nira Ashvane (Desperate) | done | done | done | done | done | — |
 | Theron Voss (Returned) | done | done | done | done | done | — |
-| Maren Calloway (Trader) | done | done | done | done | done | — |
+| Maren Calloway (Trader) | done | done | done | done | done | s02 |
 | Wren (Orphan) | done | done | done | done | done | s01 |
 
 ## World Building Coverage

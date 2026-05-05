@@ -1,8 +1,8 @@
 ---
 about: "Master timeline — all events in chronological order, pre-story through current scene."
 last_updated: "2026-05-05"
-updated_at: "s01"
-change: "Story event #18 added — Wren's delivery run"
+updated_at: "s02"
+change: "Story event #19 added — Maren's night close-out (same night as s01)"
 ---
 
 # Master Timeline
@@ -33,6 +33,7 @@ change: "Story event #18 added — Wren's delivery run"
 | 16 | TBD (recent years?) | The Walker program begins. Government-backed experiments on children to create cross-Substrate operatives. | Government officials (unnamed), Walker subjects | Likely the Industrial Heartland (Tech Lands) | Military need for scouts who can survive all zones, especially the expanding frontier | First Walkers created. Program operates through black market channels, officially doesn't exist. | Walkers become the inner lands' most valuable — and most exploited — assets. | — |
 | 17 | Present day | Expansion is accelerating. Frontier is falling. Inner lands maintain "eliminate all" policy toward Wastes-dwellers. Desperate refugees pushed toward borders. Returned raids increasing. | All factions | Continent-wide | Centuries of separation, the Substrate's growing desperation, political inertia | The status quo is unsustainable. Something must change or the inner lands will eventually be consumed. | This is where the story begins. | — |
 | 18 | Present day, evening (story start) | Wren runs a delivery for Maren through Threshold's gradient market. Makes a dead-drop for Castor Volk containing Maren's eastern dock schedule. Returns to Maren's rooftop. The gradient shifts briefly mid-run. | Wren, Maren (background), Castor Volk (implied) | Threshold — gradient market, eastern dock, Maren's building | Routine operation + coerced betrayal | Delivery completed. Information transferred to Castor. Route timing 7 min slow (Maren will notice). | First crack in Wren's dual-loyalty system. Information flowing to Castor that will trigger the Ch 14 convergence. | s01 |
+| 19 | Present day, same evening (simultaneous with #18) | Maren closes night operations. Checks route-clock: Wren 43 min (expected 36). Notes discrepancy, does not investigate. Reviews cargo manifest from Voss & Hale — items she can't identify (Walker program equipment). Files as "standard frontier equipment." | Maren, Rhen (minor) | Threshold — Maren's office, Calloway & Associates | End of business day + routine review | Two unexamined data points filed: Wren's timing gap and the unidentifiable cargo. Both will compound. | Maren's blindspot established as active choice. Walker program's material trail now runs through her operation. | s02 |
 
 ## Key Dates
 

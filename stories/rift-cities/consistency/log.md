@@ -1,8 +1,8 @@
 ---
 about: "Consistency issue log — problems found and resolved during audits."
 last_updated: "2026-05-05"
-updated_at: "s01"
-change: "s01 consistency check — no issues found"
+updated_at: "s02"
+change: "s02 consistency check — no issues found"
 ---
 
 # Consistency Log
@@ -14,7 +14,15 @@ change: "s01 consistency check — no issues found"
 
 | # | Type | Scene | Description | Severity | Resolution |
 |---|------|-------|-------------|----------|-----------|
-| — | — | — | No issues found after s01 consistency check | — | — |
+| — | — | — | No issues found after s02 consistency check | — | — |
+
+### s02 Consistency Check (post-write)
+
+- **World rules**: No violations. Threshold described consistently (gradient-forged materials, Tech-side route-clock, Rift City economics). The gradient spirit (amber) correctly described as existing only in the transitional zone.
+- **Knowledge violations**: None. Maren never references information she shouldn't have. She doesn't know what the cargo items are (correct). She doesn't know about Wren's betrayal (correct — she only sees timing data).
+- **Previous scene continuity**: Consistent. Midnight bell timing matches. Route-clock mechanism matches Wren's description from s01. Maren's one-drink ritual and office position match s01's exterior observation.
+- **Hook type variation**: s01 = Question, s02 = Hitchcock Bomb. Different. ✓
+- **Clean resolution**: No. Ends with unresolved manifest in the dark, unfinished thought about Wren. Two active bombs ticking.
 
 ### s01 Consistency Check (post-write)
 

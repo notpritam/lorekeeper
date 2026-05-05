@@ -1,8 +1,8 @@
 ---
 about: "Who knows what — tracks character knowledge state across all scenes for POV discipline."
 last_updated: "2026-05-05"
-updated_at: "s01"
-change: "Initialized with 11 secrets, 5 consistency rules after s01"
+updated_at: "s02"
+change: "Updated for s02 — Maren sees route data, cargo manifest planted, reader gains dramatic irony"
 ---
 
 # Knowledge Matrix
@@ -15,12 +15,14 @@ change: "Initialized with 11 secrets, 5 consistency rules after s01"
 | Info / Secret | Wren | Maren | Kael | Nira | Theron | Reader |
 |--------------|------|-------|------|------|--------|--------|
 | Wren feeds info to Castor Volk | knows (pre-story) | unaware | unaware | unaware | unaware | knows (s01) |
-| Wren's route timing is 7 min slow | knows (s01) | suspects (s01, will see data) | unaware | unaware | unaware | knows (s01) |
+| Wren's route timing is 7 min slow | knows (s01) | knows (s02, saw route-clock data, chose not to ask) | unaware | unaware | unaware | knows (s01) |
 | Wren's Substrate sensitivity is abnormal | unaware (thinks normal) | unaware | unaware | unaware | unaware | subtle hint (s01) |
 | Wren's neck scar = Walker program | unaware | unaware | unaware | unaware | unaware | planted (s01, invisible) |
 | Maren leaves roof unlocked for Wren | knows (pre-story) | knows (pre-story) | unaware | unaware | unaware | knows (s01) |
 | Maren tracks runner timing | knows (pre-story) | knows (pre-story) | unaware | unaware | unaware | knows (s01) |
-| Maren's Walker program supply runs | unaware | knows (pre-story) | unaware | unaware | unaware | not yet |
+| Maren's Walker program supply runs | unaware | knows (pre-story) | unaware | unaware | unaware | subtle hint (s02, manifest items reader can't decode yet) |
+| Cargo manifest has Walker program items | unaware | unaware (filed as "standard frontier equipment") | unaware | unaware | unaware | planted (s02, invisible — items listed but undecoded) |
+| Frontier expansion is accelerating | unaware | suspects (s02, economic traces) | unaware | unaware | unaware | subtle hint (s02) |
 | Kael is Walker Subject 7 | unaware | unaware | knows (pre-story) | unaware | unaware | not yet |
 | Wren is Subject 23-Discarded | unaware | unaware | unaware | unaware | unaware | not yet |
 | Castor knows about Wren's scar | unaware | unaware | unaware | unaware | unaware | not yet |
@@ -43,6 +45,8 @@ change: "Initialized with 11 secrets, 5 consistency rules after s01"
 |-------|-----------|------|-----|--------|-----------|
 | s01 | Maren's eastern dock schedule + 2 ship names + arrival window | Wren | Castor Volk (via dead-drop) | dead-drop (written note) | yes |
 | s01 | Wren's route was 7 min slow | Route-clock (system) | Maren (will see in morning) | discovered (automated logging) | yes |
+| s02 | Wren's 43-minute route (vs 36 expected) | Route-clock | Maren (confirms data point) | read from mechanism | yes |
+| s02 | Unidentified cargo items (C2 interfaces, pediatric housings) | Manifest (Voss & Hale) | Maren (files without investigation) | written manifest | yes (items real, significance unknown to her) |
 
 ## Consistency Rules
 
