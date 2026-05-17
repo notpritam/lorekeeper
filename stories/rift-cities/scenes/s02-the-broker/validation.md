@@ -1,8 +1,8 @@
 ---
 about: "Validation checklist for s02-the-broker — all checks must pass before merge."
-last_updated: "2026-05-05"
+last_updated: "2026-05-17"
 updated_at: "s02"
-change: "All 23 checks passing — PASS"
+change: "Add visual storyboard specs"
 ---
 
 # Chapter Validation — Scene 2

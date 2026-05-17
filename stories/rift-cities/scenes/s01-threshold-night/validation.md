@@ -1,8 +1,8 @@
 ---
 about: "Validation checklist for s01-threshold-night — all checks must pass before merge."
-last_updated: "2026-05-05"
+last_updated: "2026-05-17"
 updated_at: "s01"
-change: "Chapter 1 scene files created and validated"
+change: "Add visual storyboard and panel specs"
 ---
 
 # Chapter Validation — Scene 1

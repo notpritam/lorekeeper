@@ -1,0 +1,29 @@
+{
+  "page-01-panel-1-1.jpeg": {
+    "uploadedAt": "2026-05-05T11:49:38.397Z"
+  },
+  "page-02-panel-2-1.jpeg": {
+    "uploadedAt": "2026-05-05T12:01:32.621Z"
+  },
+  "page-02-panel-2-2.jpeg": {
+    "uploadedAt": "2026-05-05T12:01:36.662Z"
+  },
+  "page-01.jpeg": {
+    "label": "Page 1",
+    "uploadedAt": "2026-05-05T12:18:32.389Z",
+    "panel": "page-1",
+    "page": 1
+  },
+  "page-02.jpeg": {
+    "label": "Page 2",
+    "uploadedAt": "2026-05-05T12:53:14.629Z",
+    "panel": "page-2",
+    "page": 2
+  },
+  "page-03.jpeg": {
+    "panel": "page-3",
+    "page": 3,
+    "label": "Page 3",
+    "uploadedAt": "2026-05-05T12:50:14.540Z"
+  }
+}
