@@ -2,7 +2,7 @@
 about: "Who knows what — tracks character knowledge state across all scenes for POV discipline."
 last_updated: "2026-05-05"
 updated_at: "s02"
-change: "Updated for s02 — Maren sees route data, cargo manifest planted, reader gains dramatic irony"
+change: "Consistency review fixes — clarified Maren's manifest access (Row 24), added Substrate hint for reader (Row 29), added manifest delivery to info flow log"
 ---
 
 # Knowledge Matrix
@@ -21,12 +21,12 @@ change: "Updated for s02 — Maren sees route data, cargo manifest planted, read
 | Maren leaves roof unlocked for Wren | knows (pre-story) | knows (pre-story) | unaware | unaware | unaware | knows (s01) |
 | Maren tracks runner timing | knows (pre-story) | knows (pre-story) | unaware | unaware | unaware | knows (s01) |
 | Maren's Walker program supply runs | unaware | knows (pre-story) | unaware | unaware | unaware | subtle hint (s02, manifest items reader can't decode yet) |
-| Cargo manifest has Walker program items | unaware | unaware (filed as "standard frontier equipment") | unaware | unaware | unaware | planted (s02, invisible — items listed but undecoded) |
+| Cargo manifest has Walker program items | unaware | knows (s02, has physical manifest filed but can't decode item names) | unaware | unaware | unaware | planted (s02, invisible — items listed but undecoded) |
 | Frontier expansion is accelerating | unaware | suspects (s02, economic traces) | unaware | unaware | unaware | subtle hint (s02) |
 | Kael is Walker Subject 7 | unaware | unaware | knows (pre-story) | unaware | unaware | not yet |
 | Wren is Subject 23-Discarded | unaware | unaware | unaware | unaware | unaware | not yet |
 | Castor knows about Wren's scar | unaware | unaware | unaware | unaware | unaware | not yet |
-| The Substrate's true nature (reaching, not attacking) | unaware | unaware | unaware | unaware | unaware | not yet |
+| The Substrate's true nature (reaching, not attacking) | unaware | unaware | unaware | unaware | unaware | subtle hint (s01 — Wren feels loneliness/reaching but dismisses it) |
 
 ### Legend
 - **knows (sN)**: learned this fact in scene N
@@ -47,6 +47,7 @@ change: "Updated for s02 — Maren sees route data, cargo manifest planted, read
 | s01 | Wren's route was 7 min slow | Route-clock (system) | Maren (will see in morning) | discovered (automated logging) | yes |
 | s02 | Wren's 43-minute route (vs 36 expected) | Route-clock | Maren (confirms data point) | read from mechanism | yes |
 | s02 | Unidentified cargo items (C2 interfaces, pediatric housings) | Manifest (Voss & Hale) | Maren (files without investigation) | written manifest | yes (items real, significance unknown to her) |
+| s02 | Frontier cargo manifest (encoded) | Voss & Hale intermediary | Maren | manifest delivery | yes (items listed but undecoded; filed for future investigation) |
 
 ## Consistency Rules
 

@@ -117,4 +117,123 @@ describe("Lorekeeper API", () => {
     });
     expect(res.status).toBe(400);
   });
+
+  it("POST /api/scene creates a numbered scene folder", async () => {
+    await fs.mkdir(path.join(TEST_STORY_DIR, "scenes/_template"), { recursive: true });
+    await fs.writeFile(
+      path.join(TEST_STORY_DIR, "scenes/_template/draft.md"),
+      "# Scene — Draft\n\n---\n\n"
+    );
+    await fs.writeFile(
+      path.join(TEST_STORY_DIR, "scenes/_template/scene.md"),
+      "# Scene Brief\n"
+    );
+
+    const res = await fetch(`${BASE}/scene`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ story: TEST_STORY, slug: "the-test-scene" }),
+    });
+    const data = await res.json();
+    expect(res.status).toBe(200);
+    expect(data.ok).toBe(true);
+    expect(data.name).toBe("s01-the-test-scene");
+
+    const draftExists = await fs.stat(
+      path.join(TEST_STORY_DIR, "scenes/s01-the-test-scene/draft.md")
+    ).then(() => true).catch(() => false);
+    expect(draftExists).toBe(true);
+  });
+
+  it("POST /api/scene auto-increments scene number", async () => {
+    const res = await fetch(`${BASE}/scene`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ story: TEST_STORY, slug: "second-scene" }),
+    });
+    const data = await res.json();
+    expect(res.status).toBe(200);
+    expect(data.name).toBe("s02-second-scene");
+  });
+
+  it("POST /api/scene returns 400 without required fields", async () => {
+    const res = await fetch(`${BASE}/scene`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ story: TEST_STORY }),
+    });
+    expect(res.status).toBe(400);
+  });
+
+  it("POST /api/character creates a character folder", async () => {
+    await fs.mkdir(path.join(TEST_STORY_DIR, "characters/_template"), { recursive: true });
+    await fs.writeFile(
+      path.join(TEST_STORY_DIR, "characters/_template/profile.md"),
+      "# Character Profile\n"
+    );
+    await fs.writeFile(
+      path.join(TEST_STORY_DIR, "characters/_template/psychology.md"),
+      "# Character Psychology\n"
+    );
+
+    const res = await fetch(`${BASE}/character`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ story: TEST_STORY, name: "Kakashi Hatake" }),
+    });
+    const data = await res.json();
+    expect(res.status).toBe(200);
+    expect(data.ok).toBe(true);
+    expect(data.name).toBe("kakashi-hatake");
+
+    const profileExists = await fs.stat(
+      path.join(TEST_STORY_DIR, "characters/kakashi-hatake/profile.md")
+    ).then(() => true).catch(() => false);
+    expect(profileExists).toBe(true);
+  });
+
+  it("POST /api/character returns 400 without required fields", async () => {
+    const res = await fetch(`${BASE}/character`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ story: TEST_STORY }),
+    });
+    expect(res.status).toBe(400);
+  });
+
+  it("GET /api/reader/:story returns chapters from scene drafts", async () => {
+    await fs.writeFile(
+      path.join(TEST_STORY_DIR, "scenes/s01-the-test-scene/draft.md"),
+      "# The Test Scene\n\nThe morning mist clung to the rooftops of the hidden village like a burial shroud."
+    );
+
+    const res = await fetch(`${BASE}/reader/${TEST_STORY}`);
+    const data = await res.json();
+    expect(res.status).toBe(200);
+    expect(data.chapters).toBeDefined();
+    expect(data.chapters.length).toBeGreaterThanOrEqual(1);
+    expect(data.chapters[0].scene).toBe("s01-the-test-scene");
+    expect(data.chapters[0].content).toContain("morning mist");
+  });
+
+  it("GET /api/reader/:story returns empty chapters when no scenes", async () => {
+    await fs.mkdir(path.join(STORIES_DIR, "__test-empty__"), { recursive: true });
+    await fs.writeFile(
+      path.join(STORIES_DIR, "__test-empty__/story.md"),
+      "# Empty Story"
+    );
+
+    const res = await fetch(`${BASE}/reader/__test-empty__`);
+    const data = await res.json();
+    expect(data.chapters).toBeDefined();
+    expect(data.chapters.length).toBe(0);
+
+    await fs.rm(path.join(STORIES_DIR, "__test-empty__"), { recursive: true, force: true });
+  });
+
+  it("GET /api/reader/:story includes story title", async () => {
+    const res = await fetch(`${BASE}/reader/${TEST_STORY}`);
+    const data = await res.json();
+    expect(data.title).toBeDefined();
+  });
 });

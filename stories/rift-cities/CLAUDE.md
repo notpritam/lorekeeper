@@ -228,3 +228,45 @@ Each POV character's chapters must:
 - Color the narrative with their psychological biases (from psychology.md)
 - Plant one clue visible only to an attentive reader
 - Advance at least one hidden thread the character isn't aware of
+
+## Visual Bible — Manga Conversion System
+
+Every chapter is designed to be convertible to colored manga panels. The system lives in `visual-bible/` and per-scene `visuals.md` files.
+
+### Architecture
+
+```
+visual-bible/
+├── style-guide.md              # Art style, color theory, rendering rules
+├── locations/threshold.md      # Location prompt blocks (reusable per location)
+├── prompt-templates/           # Templates for storyboard creation
+└── reference-images/           # Generated character sheets (anchor images)
+
+characters/{name}/appearance.md  # Per-character: visual details + AI prompt block + color palette
+scenes/s{NN}-{slug}/visuals.md  # Per-chapter: panel-by-panel storyboard with full prompts
+```
+
+### Per-Scene Storyboard (`visuals.md`)
+
+Created alongside or after the prose draft. Breaks the chapter into manga panels:
+- Each panel gets: shot type, characters present, expression, background, lighting, key detail, narrative moment, and a **full generation prompt**
+- Prompts are assembled from character identity blocks + location blocks + scene-specific details
+- Character identity blocks are NEVER rephrased — same wording in every panel
+- Lighting progresses continuously through the chapter
+- 18-25 pages per chapter, ~3-5 panels per page
+
+### Consistency Rules
+
+1. Character appearance files contain a **prompt block** — sacred text, never paraphrased
+2. Location files contain **identity blocks** — reused verbatim for that location
+3. `style-guide.md` defines the **style block** — goes at the start of every prompt
+4. Colors defined as hex values — consistent across all generations
+5. **Anti-drift notes** in each character file specify what AI commonly gets wrong
+
+### Workflow Addition
+
+After `/write-scene` and `/update-state`, create `visuals.md`:
+1. Read the draft and identify key beats (15-25 per chapter)
+2. Map beats to panel types (close-up, wide, detail, etc.)
+3. Write full prompts for each panel using character/location blocks
+4. Note lighting progression and emotional arc visually

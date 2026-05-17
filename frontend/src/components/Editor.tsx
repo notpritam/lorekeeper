@@ -70,12 +70,12 @@ export default function Editor({ filePath, content, onSave }: EditorProps) {
 
   if (!filePath) {
     return (
-      <div className="flex-1 flex items-center justify-center bg-white">
+      <div className="flex-1 flex items-center justify-center bg-[var(--bg-primary)]">
         <div className="text-center">
-          <p className="text-neutral-400 text-sm">
+          <p className="text-[var(--text-muted)] text-sm">
             Select a file from the sidebar
           </p>
-          <p className="text-neutral-300 text-xs mt-1">
+          <p className="text-[var(--text-muted)] opacity-60 text-xs mt-1">
             or create a new story to get started
           </p>
         </div>
@@ -84,20 +84,20 @@ export default function Editor({ filePath, content, onSave }: EditorProps) {
   }
 
   return (
-    <div className="flex-1 flex flex-col bg-white min-w-0">
-      <div className="flex items-center justify-between px-6 py-3 border-b border-neutral-200">
+    <div className="flex-1 flex flex-col bg-[var(--bg-primary)] min-w-0">
+      <div className="flex items-center justify-between px-6 py-3 border-b border-[var(--border)]">
         <div className="flex items-center gap-3">
-          <h2 className="text-sm font-medium text-neutral-900">
+          <h2 className="text-sm font-medium text-[var(--text-primary)]">
             {fileName(filePath)}
           </h2>
           {isEditing && (
-            <span className="text-[11px] bg-amber-100 text-amber-700 px-1.5 py-0.5 rounded font-medium">
+            <span className="text-[11px] bg-[var(--accent)] text-[var(--bg-primary)] px-1.5 py-0.5 rounded font-medium">
               Editing
             </span>
           )}
         </div>
         <div className="flex items-center gap-3">
-          <span className="text-[11px] text-neutral-400">
+          <span className="text-[11px] text-[var(--text-muted)]">
             {wordCount(isEditing ? editContent : content)} words
           </span>
           {isEditing ? (
@@ -107,14 +107,14 @@ export default function Editor({ filePath, content, onSave }: EditorProps) {
                   setEditContent(content);
                   setIsEditing(false);
                 }}
-                className="text-xs px-3 py-1 text-neutral-500 hover:text-neutral-700 transition-colors"
+                className="text-xs px-3 py-1 text-[var(--text-muted)] hover:text-[var(--text-primary)] transition-colors"
               >
                 Cancel
               </button>
               <button
                 onClick={handleSave}
                 disabled={saving}
-                className="text-xs px-3 py-1 bg-neutral-900 text-white rounded hover:bg-neutral-800 transition-colors disabled:opacity-50"
+                className="text-xs px-3 py-1 bg-[var(--accent)] text-[var(--bg-primary)] rounded hover:opacity-80 transition-opacity disabled:opacity-50"
               >
                 {saving ? "Saving..." : "Save"}
               </button>
@@ -122,7 +122,7 @@ export default function Editor({ filePath, content, onSave }: EditorProps) {
           ) : (
             <button
               onClick={() => setIsEditing(true)}
-              className="text-xs px-3 py-1 border border-neutral-200 rounded text-neutral-600 hover:bg-neutral-50 transition-colors"
+              className="text-xs px-3 py-1 border border-[var(--border)] rounded text-[var(--text-secondary)] hover:bg-[var(--bg-hover)] transition-colors"
             >
               Edit
             </button>
@@ -140,7 +140,7 @@ export default function Editor({ filePath, content, onSave }: EditorProps) {
             autoFocus
           />
         ) : (
-          <div className="prose prose-neutral prose-sm max-w-none p-8">
+          <div className="prose prose-sm max-w-none p-8">
             <ReactMarkdown remarkPlugins={[remarkGfm]}>
               {content}
             </ReactMarkdown>
